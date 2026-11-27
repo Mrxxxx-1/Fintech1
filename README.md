@@ -25,13 +25,14 @@ Output goes to `site/` (git-ignored).
 
 ```
 docs/
-  index.md                 Course overview, schedule, roles
+  index.md                 Course overview, schedule, format
   sessions/NN-slug/        lesson.md + exercises.md per session
   capstone/                Capstone sprint overview
   resources/               Setup guide, AI lab protocol, glossary
 mkdocs.yml                 Theme, extensions, navigation
 requirements.txt           Site dependencies
-requirements-labs.txt      Student lab dependencies
 ```
+
+Student lab notebooks, data snapshots and app starters live in the public `fintech-labs` repo.
 
 See `CLAUDE.md` for the page-writing rules.

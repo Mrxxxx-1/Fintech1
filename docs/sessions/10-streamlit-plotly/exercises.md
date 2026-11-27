@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Build a 1-page stock & crypto explorer with a ticker box and date filter.
 
+[:simple-github: Open your Codespace](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1){ .md-button .md-button--primary target="_blank" }
+
+Reopen the same Codespace each session so your work carries over. Details are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Layout: title, sidebar, chart placement, colors and labels

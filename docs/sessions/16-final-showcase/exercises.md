@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Live dashboard demonstration and individual presentations.
 
+[:simple-github: Open your Codespace](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1){ .md-button .md-button--primary target="_blank" }
+
+Reopen the same Codespace each session so your work carries over. Details are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Present the business narrative, case studies and UX walkthrough

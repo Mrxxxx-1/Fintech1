@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Compare gross margins across four business-model archetypes with `pandas`.
 
+[:simple-googlecolab: Open the lab in Colab](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/08-tech-business-models.ipynb){ .md-button .md-button--primary target="_blank" }
+
+Click **File → Save a copy in Drive** first so your work is saved. Other options are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Build the revenue / gross-profit table and charts gross margin by archetype

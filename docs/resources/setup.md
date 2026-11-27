@@ -1,58 +1,85 @@
 # Setup Guide
 
-Install everything once, before Session 1. We use ==Python 3.10+==, a ==virtual environment== to keep packages tidy, and JupyterLab or VS Code as the editor. Total time: about 15 minutes.
+Labs run in the browser, so nobody installs anything. Sessions 1–9 use ==Google Colab== notebooks. Sessions 10–16 use ==GitHub Codespaces==, a full coding workspace that can run Streamlit apps.
 
 ```mermaid
 flowchart LR
-    A[Install Python 3.10+] --> B[Create a virtual environment]
-    B --> C[Install lab packages]
-    C --> D[Run the smoke test]
-    D --> E[Ready for Session 1]
+    A["Sessions 1–9<br/>Google Colab<br/>(Google account)"] --> B["Session 10<br/>Codespace on the labs repo<br/>(GitHub account)"]
+    B --> C["Sessions 11–16<br/>Codespace on your own<br/>capstone repo"]
 ```
 
-## 1 · Install Python
+| | Google Colab | GitHub Codespaces |
+|---|---|---|
+| **Used in** | Sessions 1–9 | Sessions 10–16 |
+| **Account** | Google account | GitHub account (age 13+) |
+| **Cost** | Free | Free personal quota covers the course |
+| **Runs** | Notebooks: `pandas`, `plotly`, `yfinance` | Notebooks **and** Streamlit web apps |
+| **AI assistant** | Gemini button built in | Any AI chat, or GitHub Copilot if enabled |
 
-| OS | How |
-|----|-----|
-| Windows | Download from [python.org](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"** |
-| macOS | Download from [python.org](https://www.python.org/downloads/) or `brew install python` |
+## Before Session 1 · Colab (5 min)
 
-## 2 · Create the Lab Environment
+1. Sign in to a Google account.
+2. On any Exercises page, click **Open the lab in Colab**.
+3. In Colab, click **File → Save a copy in Drive**. Work in *your copy* from now on.
+4. Run the first code cell. You should see `Ready!` (Session 1 has no setup cell).
+
+!!! warning "Save a copy first"
+    Changes to the original notebook are not saved. Always work in the copy in your Drive.
+
+## Before Session 10 · Codespaces (10 min)
+
+1. Create a free account at [github.com](https://github.com/signup).
+2. On the Session 10 Exercises page, click **Open your Codespace**, then **Create codespace**.
+3. Wait about two minutes for packages to install. `START_HERE.md` opens when it's ready.
+4. In the Terminal, run:
+
+    ```bash
+    streamlit run apps/10-explorer/app.py
+    ```
+
+5. Next session, reopen the **same** Codespace from [github.com/codespaces](https://github.com/codespaces) so your work carries over.
+
+!!! tip "Capstone (Session 11)"
+    Each student or team makes their own copy of the labs repo: on the repo page click **Use this template → Create a new repository**, then **Code → Codespaces → Create codespace**. Commit and sync at the end of every session.
+
+!!! note "Codespaces quota"
+    Stop your Codespace when class ends (it also stops by itself after 30 minutes idle). Delete old Codespaces you no longer need from [github.com/codespaces](https://github.com/codespaces).
+
+## When Yahoo Finance Is Blocked
+
+Live prices come from `yfinance`, which can be blocked when many people share one network. Every lab falls back to saved data automatically, and `offline=True` skips Yahoo entirely.
+
+| Helper | Returns |
+|--------|---------|
+| `load_prices(["SPY", "BTC-USD"], start="2020-01-01")` | Closing prices, one column per ticker |
+| `load_ohlcv("AAPL", start="2024-01-01")` | Open, High, Low, Close, Volume for one ticker |
+| `load_table("companies")` | Saved table: `companies` or `business_models` |
+
+## Optional · Run Locally
+
+For students who want everything on their own computer:
 
 === "Windows (PowerShell)"
 
     ```powershell
-    mkdir fintech-labs; cd fintech-labs
+    git clone https://github.com/Mrxxxx-1/fintech-labs.git
+    cd fintech-labs
     python -m venv .venv
     .venv\Scripts\Activate.ps1
-    pip install pandas numpy yfinance plotly streamlit jupyterlab
+    pip install -r requirements.txt
+    jupyter lab
     ```
 
 === "macOS / Linux"
 
     ```bash
-    mkdir fintech-labs && cd fintech-labs
+    git clone https://github.com/Mrxxxx-1/fintech-labs.git
+    cd fintech-labs
     python3 -m venv .venv
     source .venv/bin/activate
-    pip install pandas numpy yfinance plotly streamlit jupyterlab
+    pip install -r requirements.txt
+    jupyter lab
     ```
-
-## 3 · Smoke Test
-
-Paste this into a new notebook cell (`jupyter lab`) and run it.
-
-```python
-import pandas as pd
-import yfinance as yf
-import plotly.express as px
-
-prices = yf.download("SPY", period="1y", auto_adjust=True)["Close"].squeeze()
-print(f"Rows downloaded: {len(prices)}")
-px.line(prices, title="SPY — last 12 months").show()
-```
-
-!!! success "You're ready"
-    If you see a row count and a line chart, everything works.
 
 ## Toolkit at a Glance
 

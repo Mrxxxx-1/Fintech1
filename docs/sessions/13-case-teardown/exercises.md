@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Integrate SpaceX and Unitree financial cards and segment charts.
 
+[:simple-github: Open your Codespace](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1){ .md-button .md-button--primary target="_blank" }
+
+Reopen the same Codespace each session so your work carries over. Details are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Format the business model comparisons and segment charts (Starlink recurring revenue vs. Unitree unit sales)

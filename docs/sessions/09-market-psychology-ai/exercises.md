@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Use LLMs with structured prompts to summarize an earnings release and flag risks.
 
+[:simple-googlecolab: Open the lab in Colab](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/09-market-psychology-ai.ipynb){ .md-button .md-button--primary target="_blank" }
+
+Click **File → Save a copy in Drive** first so your work is saved. Other options are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Extract the hard numbers (revenue, net income, FCF, guidance) and checks the AI's summary against them

@@ -17,7 +17,12 @@ Private MkDocs Material site for a 16-session, 2-hour-per-session FinTech course
 ## Exercises pages
 Every one has a **Describe → Generate → Understand** challenge: plain-English `# DESCRIBE` comments first, then the AI prompt template, then a variable table students explain aloud. Put a tested reference solution in a collapsed `??? success` block.
 
+## Student labs (separate public repo)
+- Starter notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`). This site repo stays private; reference solutions stay here, never in the labs repo.
+- Sessions 1–9: Colab notebooks (`notebooks/NN-slug.ipynb`), linked by an "Open the lab in Colab" button on each Exercises page. Sessions 10–16: GitHub Codespaces button.
+- Labs load data only through `fintech_data.py` (`load_prices`, `load_ohlcv`, `load_table`), which falls back to `data/*.csv` when Yahoo is blocked.
+
 ## Checks
 - `mkdocs build --strict` must pass (CI runs it).
-- Run any Python in reference solutions before committing.
+- Run any Python in reference solutions before committing. Execute lab notebooks' starter cells after changing them.
 - Case-study figures (SpaceX/SPCX, Unitree/688836.SS) come from the instructor's plan; mark unverified numbers instead of inventing them.

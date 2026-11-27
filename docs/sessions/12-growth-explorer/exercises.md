@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Build the interactive multi-asset growth tab.
 
+[:simple-github: Open your Codespace](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1){ .md-button .md-button--primary target="_blank" }
+
+Reopen the same Codespace each session so your work carries over. Details are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Connect the output to a Plotly line chart with hover tooltips and a log/linear toggle

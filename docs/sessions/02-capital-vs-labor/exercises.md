@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Ingest and filter a table of large companies with `pandas`; compute market caps.
 
+[:simple-googlecolab: Open the lab in Colab](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/02-capital-vs-labor.ipynb){ .md-button .md-button--primary target="_blank" }
+
+Click **File → Save a copy in Drive** first so your work is saved. Other options are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Load the company table, computes market caps, filters and ranks

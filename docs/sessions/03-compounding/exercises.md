@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Code an interactive compounding & inflation calculator.
 
+[:simple-googlecolab: Open the lab in Colab](https://colab.research.google.com/github/Mrxxxx-1/fintech-labs/blob/main/notebooks/03-compounding.ipynb){ .md-button .md-button--primary target="_blank" }
+
+Click **File → Save a copy in Drive** first so your work is saved. Other options are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Design the slider layout and the "mattress vs. market" chart story

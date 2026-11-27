@@ -3,6 +3,10 @@
 !!! abstract "Lab goal"
     Code drawdown charts and an asset-allocation slider in Streamlit.
 
+[:simple-github: Open your Codespace](https://codespaces.new/Mrxxxx-1/fintech-labs?quickstart=1){ .md-button .md-button--primary target="_blank" }
+
+Reopen the same Codespace each session so your work carries over. Details are in the [Setup Guide](../../resources/setup.md).
+
 ## Lab Tasks
 
 - Add the interactive allocation sliders (e.g., S&P 500 / Tech / Crypto) and the risk-return display
