@@ -1,0 +1,23 @@
+# Mindset-First FinTech & Investing — Course Site
+
+Private MkDocs Material site for a 16-session, 2-hour-per-session FinTech course for high school students with no finance background. The course is meant to scale to many future cohorts.
+
+## Layout
+- `docs/sessions/NN-slug/lesson.md` + `exercises.md` for each session; nav is explicit in `mkdocs.yml`.
+- **Session 1 is the finished exemplar.** Sessions 2–16 are skeletons with `!!! todo` blocks to replace.
+- `docs/capstone/`, `docs/resources/` (setup, AI protocol, glossary).
+
+## Writing rules (every Lesson page)
+1. **2–4 sentences max** per concept explanation. No walls of text.
+2. Wrap every core financial/technical term in `==double equals==` (yellow highlight). Add new terms to `docs/resources/glossary.md`.
+3. Follow every concept **immediately** with a valid `mermaid` diagram or a compact Markdown table.
+4. Keep the fixed timeline: 0:00–0:25 Concept & Socratic · 0:25–0:55 Anchor Case · 0:55–1:05 Break · 1:05–1:45 Python & AI Lab · 1:45–2:00 Teach-Back & Preview.
+5. **No student-specific roles anywhere on the site** (no Student A/B, grade levels, or named pairs). Write for any student or group size. The capstone may describe two *workstreams* (Interface & story / Data & math), never assigned people. Teach-back prompts are a pool any student picks from.
+
+## Exercises pages
+Every one has a **Describe → Generate → Understand** challenge: plain-English `# DESCRIBE` comments first, then the AI prompt template, then a variable table students explain aloud. Put a tested reference solution in a collapsed `??? success` block.
+
+## Checks
+- `mkdocs build --strict` must pass (CI runs it).
+- Run any Python in reference solutions before committing.
+- Case-study figures (SpaceX/SPCX, Unitree/688836.SS) come from the instructor's plan; mark unverified numbers instead of inventing them.

@@ -1,0 +1,7 @@
+# Student lab environment (Python 3.10+)
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.40
+plotly>=5.20
+streamlit>=1.35
+jupyterlab>=4.0
