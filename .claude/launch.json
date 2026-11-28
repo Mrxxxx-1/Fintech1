@@ -2,9 +2,23 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "mkdocs",
+      "name": "mkdocs (Windows)",
       "runtimeExecutable": ".venv/Scripts/mkdocs.exe",
-      "runtimeArgs": ["serve", "--dev-addr", "127.0.0.1:8000"],
+      "runtimeArgs": [
+        "serve",
+        "--dev-addr",
+        "127.0.0.1:8000"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "mkdocs (macOS)",
+      "runtimeExecutable": ".venv/bin/mkdocs",
+      "runtimeArgs": [
+        "serve",
+        "--dev-addr",
+        "127.0.0.1:8000"
+      ],
       "port": 8000
     }
   ]

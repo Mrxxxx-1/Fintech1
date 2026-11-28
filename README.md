@@ -4,9 +4,20 @@ Private course website (Material for MkDocs) for a 16-session FinTech & investin
 
 ## Run locally
 
+Windows (PowerShell):
+
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+mkdocs serve
+```
+
+macOS / Linux (Terminal):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 mkdocs serve
 ```
@@ -15,7 +26,9 @@ Open http://127.0.0.1:8000.
 
 ## Build
 
-```powershell
+With the virtual environment active (any OS):
+
+```bash
 mkdocs build --strict
 ```
 
