@@ -11,7 +11,7 @@ Private MkDocs Material site for a 16-session, 2-hour-per-session FinTech course
 1. **2–4 sentences max** per concept explanation. No walls of text.
 2. Wrap every core financial/technical term in `==double equals==` (yellow highlight). Add new terms to `docs/resources/glossary.md`.
 3. Follow every concept **immediately** with a valid `mermaid` diagram or a compact Markdown table.
-4. Keep the fixed timeline: 0:00–0:25 Concept & Socratic · 0:25–0:55 Anchor Case · 0:55–1:05 Break · 1:05–1:45 Python & AI Lab · 1:45–2:00 Teach-Back & Preview.
+4. Keep the fixed block order: 1 Concept Intro & Socratic · 2 Anchor Case Teardown · 3 Break · 4 Guided Python & AI Lab · 5 Teach-Back & Preview. **Never show clock times or suggested durations on student-facing pages or lab notebooks** (pages are projected to students). Pacing lives only in the README's instructor section. Durations that are part of a task (3-minute teach-back, 15-minute defense) are fine.
 5. **No student-specific roles anywhere on the site** (no Student A/B, grade levels, or named pairs). Write for any student or group size. The capstone may describe two *workstreams* (Interface & story / Data & math), never assigned people. Teach-back prompts are a pool any student picks from.
 
 ## Exercises pages

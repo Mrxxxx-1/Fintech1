@@ -9,19 +9,19 @@
     | **Anchor case** | Stripe, PayPal, Apple Pay |
     | **Lab** | Build a digital ledger in Python → [Exercises](exercises.md) |
 
-## Session Timeline
+## Today's Plan
 
-| Time | Block | What happens |
-|------|-------|--------------|
-| 0:00–0:25 | Concept Intro & Socratic Discussion | Money-evolution timeline, reserve-lending table, card-swipe journey |
-| 0:25–0:55 | Anchor Case Teardown | Stripe / PayPal / Apple Pay teardown; fee split on a $100 purchase |
-| 0:55–1:05 | Break | Screens off |
-| 1:05–1:45 | Guided Python & AI Lab | Build a ledger with `transfer()` logic and a double-spend check |
-| 1:45–2:00 | Teach-Back & Preview | Each student explains one idea in 3 minutes |
+| Block | What happens |
+|-------|--------------|
+| Concept Intro & Socratic Discussion | Money-evolution timeline, reserve-lending table, card-swipe journey |
+| Anchor Case Teardown | Stripe / PayPal / Apple Pay teardown; fee split on a $100 purchase |
+| Break | Screens off |
+| Guided Python & AI Lab | Build a ledger with `transfer()` logic and a double-spend check |
+| Teach-Back & Preview | Each student explains one idea in 3 minutes |
 
 ---
 
-## 1 · Concept Intro (0:00–0:25)
+## 1 · Concept Intro
 
 ### From Barter to Fiat
 
@@ -93,7 +93,7 @@ Every company on the rails charges a slice, and the merchant pays for all of it.
 
 ---
 
-## 2 · Anchor Case Teardown (0:25–0:55)
+## 2 · Anchor Case Teardown
 
 Use the four-question teardown on each company, then compare.
 
@@ -120,13 +120,13 @@ flowchart LR
 
 ---
 
-## 3 · Break (0:55–1:05)
+## 3 · Break
 
-:material-coffee: Screens off. Ten minutes.
+:material-coffee: Screens off.
 
 ---
 
-## 4 · Guided Python & AI Lab (1:05–1:45)
+## 4 · Guided Python & AI Lab
 
 Build a ==digital ledger== with a Python dictionary: track balances, move money, and block ==double-spending==. Full instructions are on the [Exercises](exercises.md) page.
 
@@ -142,7 +142,7 @@ flowchart LR
 
 ---
 
-## 5 · Teach-Back & Preview (1:45–2:00)
+## 5 · Teach-Back & Preview
 
 Each student picks one prompt and explains it in 3 minutes, without notes.
 

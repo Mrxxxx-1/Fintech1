@@ -9,19 +9,19 @@
     | **Anchor case** | The Dot-Com Crash, 2008 GFC, 2020 Liquidity Shock |
     | **Lab** | Visualize historical crashes and recovery: all-stock vs. diversified portfolio → [Exercises](exercises.md) |
 
-## Session Timeline
+## Today's Plan
 
-| Time | Block | What happens |
-|------|-------|--------------|
-| 0:00–0:25 | Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
-| 0:25–0:55 | Anchor Case Teardown | The Dot-Com Crash, 2008 GFC, 2020 Liquidity Shock |
-| 0:55–1:05 | Break | Screens off |
-| 1:05–1:45 | Guided Python & AI Lab | Visualize historical crashes and recovery: all-stock vs. diversified portfolio |
-| 1:45–2:00 | Teach-Back & Preview | Each student explains one idea in 3 minutes |
+| Block | What happens |
+|-------|--------------|
+| Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
+| Anchor Case Teardown | The Dot-Com Crash, 2008 GFC, 2020 Liquidity Shock |
+| Break | Screens off |
+| Guided Python & AI Lab | Visualize historical crashes and recovery: all-stock vs. diversified portfolio |
+| Teach-Back & Preview | Each student explains one idea in 3 minutes |
 
 ---
 
-## 1 · Concept Intro (0:00–0:25)
+## 1 · Concept Intro
 
 Concept path for today:
 
@@ -85,7 +85,7 @@ flowchart LR
 
 ---
 
-## 2 · Anchor Case Teardown (0:25–0:55)
+## 2 · Anchor Case Teardown
 
 **Case:** The Dot-Com Crash, 2008 GFC, 2020 Liquidity Shock
 
@@ -102,19 +102,19 @@ flowchart LR
 
 ---
 
-## 3 · Break (0:55–1:05)
+## 3 · Break
 
-:material-coffee: Screens off. Ten minutes.
+:material-coffee: Screens off.
 
 ---
 
-## 4 · Guided Python & AI Lab (1:05–1:45)
+## 4 · Guided Python & AI Lab
 
 Visualize historical crashes and recovery: all-stock vs. diversified portfolio. Full instructions are on the [Exercises](exercises.md) page.
 
 ---
 
-## 5 · Teach-Back & Preview (1:45–2:00)
+## 5 · Teach-Back & Preview
 
 Each student picks one prompt and explains it in 3 minutes, without notes.
 

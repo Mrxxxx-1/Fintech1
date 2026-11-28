@@ -24,7 +24,7 @@ Reopen the same Codespace each session so your work carries over. Details are in
 
 See the full [AI Lab Protocol](../../resources/ai-lab-protocol.md).
 
-### Step 1 · Describe (no AI yet, 10 min)
+### Step 1 · Describe (no AI yet)
 
 Refine these plain-English steps together. Don't write code yet.
 
@@ -36,7 +36,7 @@ Refine these plain-English steps together. Don't write code yet.
 # 4. Draw an interactive candlestick chart with Plotly.
 ```
 
-### Step 2 · Generate (10 min)
+### Step 2 · Generate
 
 Paste your comments into the AI assistant:
 
@@ -52,7 +52,7 @@ Add a comment above each step that matches my numbering.
 Do not add features I didn't ask for.
 ```
 
-### Step 3 · Understand (10 min)
+### Step 3 · Understand
 
 Fill in this table, then explain each row aloud to the instructor.
 

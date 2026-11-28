@@ -16,7 +16,7 @@ flowchart LR
 | **Runs** | Notebooks: `pandas`, `plotly`, `yfinance` | Notebooks **and** Streamlit web apps |
 | **AI assistant** | Gemini button built in | Any AI chat, or GitHub Copilot if enabled |
 
-## Before Session 1 · Colab (5 min)
+## Before Session 1 · Colab
 
 1. Sign in to a Google account.
 2. On any Exercises page, click **Open the lab in Colab**.
@@ -26,7 +26,7 @@ flowchart LR
 !!! warning "Save a copy first"
     Changes to the original notebook are not saved. Always work in the copy in your Drive.
 
-## Before Session 10 · Codespaces (10 min)
+## Before Session 10 · Codespaces
 
 1. Create a free account at [github.com](https://github.com/signup).
 2. On the Session 10 Exercises page, click **Open your Codespace**, then **Create codespace**.
