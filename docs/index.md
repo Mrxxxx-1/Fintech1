@@ -49,18 +49,18 @@ flowchart LR
 
 ## Every Session, Same Rhythm
 
-| Time | Block | What happens |
-|------|-------|--------------|
-| 0:00–0:25 | :material-forum: Concept Intro & Socratic Discussion | Big idea, one diagram, questions before answers |
-| 0:25–0:55 | :material-magnify: Real-World Anchor Case Teardown | Dissect a real company or market event |
-| 0:55–1:05 | :material-coffee: Break | 10 minutes, screens off |
-| 1:05–1:45 | :material-language-python: Guided Python & AI Lab | Describe → Generate → Understand |
-| 1:45–2:00 | :material-presentation: Teach-Back & Preview | 3-minute student explanation + next-session hook |
+| Block | What happens |
+|-------|--------------|
+| :material-forum: Concept Intro & Socratic Discussion | Big idea, one diagram, questions before answers |
+| :material-magnify: Real-World Anchor Case Teardown | Dissect a real company or market event |
+| :material-coffee: Break | Screens off |
+| :material-language-python: Guided Python & AI Lab | Describe → Generate → Understand |
+| :material-presentation: Teach-Back & Preview | 3-minute student explanation + next-session hook |
 
 ## Who It's For
 
 | | |
 |---|---|
 | **Students** | High school students; no finance or coding background needed |
-| **Format** | 16 sessions × 2 hours, individually or in small groups |
+| **Format** | 16 sessions, individually or in small groups |
 | **You'll leave with** | A live investment-research dashboard and the vocabulary to defend it |

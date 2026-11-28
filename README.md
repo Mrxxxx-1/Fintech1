@@ -48,4 +48,14 @@ requirements.txt           Site dependencies
 
 Student lab notebooks, data snapshots and app starters live in the public `fintech-labs` repo.
 
+## Instructor pacing (not shown on the site)
+
+| Time | Block | Lab steps |
+|------|-------|-----------|
+| 0:00–0:25 | 1 · Concept Intro & Socratic Discussion | |
+| 0:25–0:55 | 2 · Anchor Case Teardown | |
+| 0:55–1:05 | 3 · Break | |
+| 1:05–1:45 | 4 · Guided Python & AI Lab | Describe 10 min · Generate 10 min · Understand 10 min · Stretch 10 min |
+| 1:45–2:00 | 5 · Teach-Back & Preview | |
+
 See `CLAUDE.md` for the page-writing rules.

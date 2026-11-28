@@ -9,19 +9,19 @@
     | **Anchor case** | "Future Tech" vs. "All-Weather Index" portfolio |
     | **Lab** | Initialize the project template and data-fetching script → [Exercises](exercises.md) |
 
-## Session Timeline
+## Today's Plan
 
-| Time | Block | What happens |
-|------|-------|--------------|
-| 0:00–0:25 | Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
-| 0:25–0:55 | Anchor Case Teardown | "Future Tech" vs. "All-Weather Index" portfolio |
-| 0:55–1:05 | Break | Screens off |
-| 1:05–1:45 | Guided Python & AI Lab | Initialize the project template and data-fetching script |
-| 1:45–2:00 | Teach-Back & Preview | Each student explains one idea in 3 minutes |
+| Block | What happens |
+|-------|--------------|
+| Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
+| Anchor Case Teardown | "Future Tech" vs. "All-Weather Index" portfolio |
+| Break | Screens off |
+| Guided Python & AI Lab | Initialize the project template and data-fetching script |
+| Teach-Back & Preview | Each student explains one idea in 3 minutes |
 
 ---
 
-## 1 · Concept Intro (0:00–0:25)
+## 1 · Concept Intro
 
 Concept path for today:
 
@@ -67,7 +67,7 @@ flowchart LR
 
 ---
 
-## 2 · Anchor Case Teardown (0:25–0:55)
+## 2 · Anchor Case Teardown
 
 **Case:** "Future Tech" vs. "All-Weather Index" portfolio
 
@@ -76,19 +76,19 @@ flowchart LR
 
 ---
 
-## 3 · Break (0:55–1:05)
+## 3 · Break
 
-:material-coffee: Screens off. Ten minutes.
+:material-coffee: Screens off.
 
 ---
 
-## 4 · Guided Python & AI Lab (1:05–1:45)
+## 4 · Guided Python & AI Lab
 
 Initialize the project template and data-fetching script. Full instructions are on the [Exercises](exercises.md) page.
 
 ---
 
-## 5 · Teach-Back & Preview (1:45–2:00)
+## 5 · Teach-Back & Preview
 
 Each student picks one prompt and explains it in 3 minutes, without notes.
 

@@ -29,7 +29,7 @@ history = []
 
 See the full [AI Lab Protocol](../../resources/ai-lab-protocol.md).
 
-### Step 1 · Describe (no AI yet, 10 min)
+### Step 1 · Describe (no AI yet)
 
 Together, finish these plain-English comments. Don't write any code yet.
 
@@ -45,7 +45,7 @@ Together, finish these plain-English comments. Don't write any code yet.
 !!! tip "Quality check"
     Read your comments aloud. Could someone who has never seen Python code it from your description alone?
 
-### Step 2 · Generate (10 min)
+### Step 2 · Generate
 
 Paste your comments into the AI assistant using the prompt template:
 
@@ -70,7 +70,7 @@ transfer("Bob", "Alice", -5)   # should be REJECTED
 print(ledger)
 ```
 
-### Step 3 · Understand (10 min)
+### Step 3 · Understand
 
 Fill in this table, then explain each row aloud to the instructor.
 
@@ -85,7 +85,7 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Stretch Challenges (10 min)
+## Stretch Challenges
 
 === "Card fees & conservation"
 
