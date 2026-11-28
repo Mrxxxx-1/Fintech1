@@ -1,0 +1,2 @@
+# Course website (MkDocs Material)
+mkdocs-material>=9.5,<10
