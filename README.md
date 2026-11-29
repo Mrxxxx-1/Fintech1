@@ -59,3 +59,9 @@ Student lab notebooks, data snapshots and app starters live in the public `finte
 | 1:45–2:00 | 5 · Teach-Back & Preview | |
 
 See `CLAUDE.md` for the page-writing rules.
+
+## License
+
+Course content © 2026 Mingrui Xu, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt it for non-commercial use with credit, under the same license. See [LICENSE](LICENSE).
+
+Lab code lives in [fintech-labs](https://github.com/Mrxxxx-1/fintech-labs) under the MIT License.
