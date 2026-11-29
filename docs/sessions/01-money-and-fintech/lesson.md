@@ -153,3 +153,8 @@ Each student picks one prompt and explains it in 3 minutes, without notes.
 
 !!! question "Preview: Session 2 · Capital vs. Labor"
     You can earn money by working an hour, or by *owning* a piece of the coffee shop. Next time: why owners usually win over decades.
+
+!!! info "Go deeper (optional)"
+    :material-youtube: **Watch:** [The Money Squeeze That's Choking the Economy](https://youtube.com/watch?v=9eBM5IF_bco) (Casual Finance)
+
+    Watch for three things: What is his main claim? What evidence does he show? How does it connect to banks creating money through loans?

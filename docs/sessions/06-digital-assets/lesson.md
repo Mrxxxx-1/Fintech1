@@ -123,3 +123,8 @@ Each student picks one prompt and explains it in 3 minutes, without notes.
 
 !!! question "Preview: Session 7 · Risk vs. Reward: How to Survive Bear Markets"
     TODO: one-sentence hook for next session.
+
+!!! info "Go deeper (optional)"
+    :material-file-document: **Read:** [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) (Satoshi Nakamoto, 2008), the original Bitcoin white paper.
+
+    You don't need to read all 9 pages. Read the abstract, section 1 (Introduction) and section 12 (Conclusion), then answer in one sentence: what problem is Bitcoin trying to solve?

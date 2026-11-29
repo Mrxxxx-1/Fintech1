@@ -1,6 +1,6 @@
 # Mindset-First FinTech & Investing
 
-Private course website (Material for MkDocs) for a 16-session FinTech & investing curriculum for high school students.
+Public course website (Material for MkDocs, live at https://mrxxxx-1.github.io/Fintech1/) for a 16-session FinTech & investing curriculum for high school students.
 
 ## Run locally
 

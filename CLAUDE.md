@@ -1,6 +1,6 @@
 # Mindset-First FinTech & Investing — Course Site
 
-Private MkDocs Material site for a 16-session, 2-hour-per-session FinTech course for high school students with no finance background. The course is meant to scale to many future cohorts.
+Public MkDocs Material site (deployed to GitHub Pages at https://mrxxxx-1.github.io/Fintech1/) for a 16-session, 2-hour-per-session FinTech course for high school students with no finance background. The course is meant to scale to many future cohorts.
 
 ## Layout
 - `docs/sessions/NN-slug/lesson.md` + `exercises.md` for each session; nav is explicit in `mkdocs.yml`.
@@ -18,7 +18,7 @@ Private MkDocs Material site for a 16-session, 2-hour-per-session FinTech course
 Every one has a **Describe → Generate → Understand** challenge: plain-English `# DESCRIBE` comments first, then the AI prompt template, then a variable table students explain aloud. Put a tested reference solution in a collapsed `??? success` block.
 
 ## Student labs (separate public repo)
-- Starter notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`). This site repo stays private; reference solutions stay here, never in the labs repo.
+- Starter notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`). Reference solutions live on this site (it is public, and students may see them); keep the labs repo to starters only.
 - Sessions 1–9: Colab notebooks (`notebooks/NN-slug.ipynb`), linked by an "Open the lab in Colab" button on each Exercises page. Sessions 10–16: GitHub Codespaces button.
 - Labs load data only through `fintech_data.py` (`load_prices`, `load_ohlcv`, `load_table`), which falls back to `data/*.csv` when Yahoo is blocked.
 

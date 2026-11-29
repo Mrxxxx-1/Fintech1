@@ -1,7 +1,8 @@
 site_name: Mindset-First FinTech & Investing
 site_description: A 16-session, visual-first FinTech and investing course for high school students.
 site_author: Course Instructor
-copyright: Private course material — not for redistribution.
+site_url: https://mrxxxx-1.github.io/Fintech1/
+copyright: Mindset-First FinTech & Investing course material.
 
 theme:
   name: material
