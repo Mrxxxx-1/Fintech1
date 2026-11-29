@@ -18,6 +18,8 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Merchant discount rate== | The total % a business pays to accept a card (e.g., 2.9% + 30¢) |
 | ==Ledger== | A record of who owns how much |
 | ==Double-spending== | Spending the same money twice, which a ledger must prevent |
+| ==Bank run== | Many customers withdrawing at once, more than a bank's reserves can cover |
+| ==Network effect== | A service gets more valuable as more people use it, which makes it hard to replace |
 
 ## Session 2 · Capital vs. Labor
 
