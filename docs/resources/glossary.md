@@ -115,6 +115,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Sentiment== | The overall mood of investors: optimistic or fearful |
 | ==Hype== | Excitement that runs ahead of the actual numbers |
 | ==Fundamentals== | The real business numbers: revenue, profit, cash flow |
+| ==Second-level thinking== | Asking what everyone else already believes, and whether they're wrong |
 | ==Free cash flow== | Cash from operations minus spending on equipment |
 | ==10-K== | A public company's detailed annual report |
 | ==Earnings call== | A live call where executives discuss results with analysts |
