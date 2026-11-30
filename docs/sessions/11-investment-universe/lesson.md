@@ -2,18 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["investment thesis"]
-    C1["asset class"]
-    C2["asset basket"]
-    C3["data pipeline"]
-    C4["OHLCV"]
-    C0 --> C1 --> C2 --> C3 --> C4
-```
-
 ### Investment thesis
 
 !!! todo "Write this concept"

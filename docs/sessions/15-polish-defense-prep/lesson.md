@@ -2,17 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["investment narrative"]
-    C1["stress test"]
-    C2["edge case"]
-    C3["risk disclosure"]
-    C0 --> C1 --> C2 --> C3
-```
-
 ### Investment narrative
 
 !!! todo "Write this concept"

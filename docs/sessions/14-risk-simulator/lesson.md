@@ -2,19 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["downside risk"]
-    C1["rolling volatility"]
-    C2["maximum drawdown"]
-    C3["portfolio weight"]
-    C4["risk-return trade-off"]
-    C5["rebalancing"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5
-```
-
 ### Key Formula
 
 \[

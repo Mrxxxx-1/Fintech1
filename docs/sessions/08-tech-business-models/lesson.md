@@ -2,21 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["SaaS"]
-    C1["recurring revenue"]
-    C2["customer lifetime value"]
-    C3["digital advertising"]
-    C4["ecosystem lock-in"]
-    C5["attach rate"]
-    C6["gross margin"]
-    C7["marginal cost"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7
-```
-
 ### Key Formula
 
 \[

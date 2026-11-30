@@ -2,21 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["wage labor"]
-    C1["equity"]
-    C2["stock share"]
-    C3["market capitalization"]
-    C4["stock exchange"]
-    C5["ETF"]
-    C6["index fund"]
-    C7["diversification"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7
-```
-
 ### Key Formula
 
 \[

@@ -2,20 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["bear market"]
-    C1["drawdown"]
-    C2["volatility"]
-    C3["diversification"]
-    C4["asset allocation"]
-    C5["risk tolerance"]
-    C6["panic selling"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6
-```
-
 ### Key Formula
 
 \[

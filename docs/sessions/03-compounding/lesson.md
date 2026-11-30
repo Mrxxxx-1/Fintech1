@@ -2,19 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["compound growth"]
-    C1["interest rate"]
-    C2["inflation"]
-    C3["real return"]
-    C4["time horizon"]
-    C5["dollar-cost averaging"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5
-```
-
 ### Key Formula
 
 \[

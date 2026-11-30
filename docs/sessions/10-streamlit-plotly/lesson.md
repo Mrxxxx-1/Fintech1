@@ -2,19 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["web app"]
-    C1["widget"]
-    C2["candlestick chart"]
-    C3["OHLCV"]
-    C4["date range filter"]
-    C5["caching"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5
-```
-
 ### Web app
 
 !!! todo "Write this concept"

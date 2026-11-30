@@ -2,22 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["venture capital"]
-    C1["seed round"]
-    C2["pre-money valuation"]
-    C3["post-money valuation"]
-    C4["share dilution"]
-    C5["secondary tender offer"]
-    C6["409A valuation"]
-    C7["S-1 filing"]
-    C8["IPO"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7 --> C8
-```
-
 ### Key Formula
 
 \[
