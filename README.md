@@ -40,7 +40,7 @@ Output goes to `site/` (git-ignored).
 docs/
   index.md                 Course overview, schedule, format
   sessions/NN-slug/        lesson.md + exercises.md per session
-  capstone/                Capstone sprint overview
+  capstone/                Project menu and briefs (Sessions 11–16)
   resources/               Setup guide, AI lab protocol, glossary
 instructor/                Pacing and sample answers (not built into the site)
 mkdocs.yml                 Theme, extensions, navigation
