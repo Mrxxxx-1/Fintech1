@@ -1,26 +1,26 @@
 # Setup Guide
 
-Labs run in the browser, so nobody installs anything. Sessions 1–9 use ==Google Colab== notebooks. Session 10 uses ==GitHub Codespaces==, a full coding workspace that can run Streamlit apps.
+Labs run in the browser, so nobody installs anything. The first four labs use ==Google Colab== notebooks. The Session 10 lab uses ==GitHub Codespaces==, a full coding workspace that can run Streamlit apps.
 
 ```mermaid
 flowchart LR
-    A["Sessions 1–9<br/>Google Colab<br/>(Google account)"] --> B["Session 10<br/>Codespace on the labs repo<br/>(GitHub account)"]
+    A["Labs 1–4<br/>Google Colab<br/>(Google account)"] --> B["Session 10<br/>Codespace on the labs repo<br/>(GitHub account)"]
 ```
 
 | | Google Colab | GitHub Codespaces |
 |---|---|---|
-| **Used in** | Sessions 1–9 | Session 10 |
+| **Used in** | Sessions 2, 4, 6, 8 | Session 10 |
 | **Account** | Google account | GitHub account (age 13+) |
 | **Cost** | Free | Free personal quota covers the course |
 | **Runs** | Notebooks: `pandas`, `plotly`, `yfinance` | Notebooks **and** Streamlit web apps |
 | **AI assistant** | Gemini button built in | Any AI chat, or GitHub Copilot if enabled |
 
-## Before Session 1 · Colab
+## Before the First Lab · Colab
 
 1. Sign in to a Google account.
 2. On any Exercises page, click **Open the lab in Colab**.
 3. In Colab, click **File → Save a copy in Drive**. Work in *your copy* from now on.
-4. Run the first code cell. You should see `Ready!` (Session 1 has no setup cell).
+4. Run the cells from the top. When you reach a `# TODO`, write that code, then run the test cell below it.
 
 !!! warning "Save a copy first"
     Changes to the original notebook are not saved. Always work in the copy in your Drive.

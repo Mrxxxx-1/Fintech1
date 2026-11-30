@@ -32,9 +32,3 @@ Not published on the site. Sample answers for the [Session 2 lesson](../docs/ses
 - Market caps: `data/companies.csv`, as of 2026-11-27.
 - The bet: [Fortune, Feb 2017](https://fortune.com/2017/02/25/warren-buffett-scorches-the-hedge-funds/); [CNBC, Feb 2018](https://www.cnbc.com/2018/02/24/warren-buffett-on-how-he-turned-a-300000-bet-into-2-million-for-charity-in-10-years.html). Sources differ slightly on the hedge-fund range (2.4–2.8% to 87.7%).
 - 90/10 instructions: [CFA Institute, 2014](https://blogs.cfainstitute.org/investor/2014/03/04/warren-buffetts-90-10-rule-of-thumb-for-retirement-investing).
-
-## Lab
-
-The notebook is complete code: students run each cell, change the commented-out line, and predict the result. Expected (Nov 27, 2026 snapshot): Apple is #1 at about $5.21 trillion with 20.2% of the top-10 total; Spotify climbs the most by price (#23 by market cap, #5 by price); with $1,000, about $202 goes to Apple.
-
-**Closing question (sample answer):** Less than "500 companies" sounds. The fund weights by market cap, so the biggest companies move it the most; in our top 10, Apple alone is about a fifth. It is still far safer than one stock, but heavily tied to a few big tech companies.

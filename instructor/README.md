@@ -2,16 +2,20 @@
 
 Not published on the site (MkDocs only builds `docs/`). Note that this repo is public, so anyone browsing GitHub can still find these files.
 
-One file per session, `NN-slug.md`, with sample answers for every question on that session's lesson page and the tested reference solution for its exercises.
+One file per session, `NN-slug.md`, with sample answers for every question on that session's lesson page. Lab solutions, expected outputs and closing-question answers are in [labs.md](labs.md).
 
-## Pacing, Sessions 1–10 (1 hour per session)
+## Pacing, Sessions 1–10 (two 1-hour sessions per meeting)
 
-| Time | Section on the page | Notes |
-|------|---------------------|-------|
-| 0:00–0:25 | Lesson · Big Ideas | Ask the Think About It questions before explaining |
-| 0:25–0:45 | Lesson · Case Study | Discussion questions |
-| 0:45–1:00 | Exercises page | Open the Colab, run the cells together, change the commented-out lines, end on the closing question |
+Each meeting covers two sessions and ends with one lab. The Exercises page sits on the second session of each pair (2, 4, 6, 8, 10).
 
-The lab is the flexible part. If concepts or the case run long, run the first cells together and assign the rest.
+| Time | Section | Notes |
+|------|---------|-------|
+| 0:00–0:25 | First session · Big Ideas | Ask the Think About It questions before explaining |
+| 0:25–0:45 | First session · Case Study | Discussion questions |
+| 0:45–1:05 | Second session · Big Ideas | |
+| 1:05–1:25 | Second session · Case Study | |
+| 1:25–2:00 | Exercises page | TODO cells until the tests pass, then Your Turn; end on the closing question |
 
-Sessions 11–16 are build sessions: see [capstone.md](capstone.md).
+If the lessons run long, finish the TODO cells in class and assign Your Turn.
+
+Sessions 11–16 (three meetings) are build sessions: see [capstone.md](capstone.md).
