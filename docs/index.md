@@ -46,11 +46,3 @@ flowchart LR
 | 14 | Capstone | [Risk, Drawdown & Volatility Module](sessions/14-risk-simulator/lesson.md) | Portfolio risk tab |
 | 15 | Capstone | [Dashboard Polish & Thesis Defense Prep](sessions/15-polish-defense-prep/lesson.md) | Full dry-run |
 | 16 | Capstone | [Final Portfolio & Research Showcase](sessions/16-final-showcase/lesson.md) | Showcase |
-
-## Who It's For
-
-| | |
-|---|---|
-| **Students** | High school students; no finance or coding background needed |
-| **Format** | 16 one-hour sessions, individually or in small groups |
-| **You'll leave with** | A live investment-research dashboard and the vocabulary to defend it |

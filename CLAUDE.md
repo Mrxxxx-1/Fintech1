@@ -8,6 +8,9 @@ Public MkDocs Material site (deployed to GitHub Pages at https://mrxxxx-1.github
 - `docs/capstone/`, `docs/resources/` (setup, AI protocol, glossary).
 - `instructor/` (outside `docs/`, not built): pacing in `instructor/README.md`; sample answers and lab reference solutions in `instructor/NN-slug.md`. The repo is public, so instructors read these as files; they just never appear on the site.
 
+## Less is more (every page)
+Students said the site felt too AI-generated. Don't add sections that describe the course itself (format, rhythm, who it's for, agendas, recaps). Only add content students learn from. When unsure, leave it out.
+
 ## Writing rules (every Lesson page)
 1. **2–4 sentences max** per concept explanation. No walls of text.
 2. Wrap every core financial/technical term in `==double equals==` (yellow highlight). Add new terms to `docs/resources/glossary.md`.
