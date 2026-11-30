@@ -28,7 +28,7 @@ Not published on the site. Sample answers for the [Session 3 lesson](../docs/ses
 
 ## Notes
 
-- The lesson table adds each deposit at the end of the month ($1,586,345 at 15). The lab notebook adds it first, then grows, so the lab ends slightly higher ($1,596,921). Both are fine; mention it if a student compares.
+- The lesson table adds each deposit at the end of the month ($1,586,345 at 15). Lab 2 adds it first, then grows, so the lab ends slightly higher ($1,596,921). Both are fine; mention it if a student compares.
 - "Eighth wonder of the world" is often credited to Einstein, but there is no reliable source that he said it. The page title doesn't attribute it.
 
 ## Sources
@@ -39,9 +39,3 @@ Not published on the site. Sample answers for the [Session 3 lesson](../docs/ses
 - About $3 billion at 65 (1995) and about 95% of wealth after 65: [Entrepreneur](https://www.entrepreneur.com/business-news/warren-buffetts-wealth-grew-after-he-turned-65-years-old/495874) (citing Barron's); [Benzinga, May 2025](https://www.benzinga.com/general/market-summary/25/05/45399940/warren-buffett-shows-how-patience-pays-98-of-his-160-billion-wealth-came-after-turning-65-) says 98%. The lesson uses "about 95%".
 - 2025-dollar column: U.S. CPI-U annual averages (1942: 16.3, 1950: 24.1, 1962: 30.2, 1995: 152.4; 2025: 321.962 from [FRED CPIAUCSL](https://fred.stlouisfed.org/graph?graph_id=1571396)). If he graduated in 1951 (CPI 26.0), $9,800 is about $121,000.
 - About $150 billion in 2025: [Yahoo Finance](https://finance.yahoo.com/news/warren-buffett-retired-150b-fortune-170000952.html). Net worth moves with Berkshire's share price.
-
-## Lab
-
-The notebook is complete code: students run each cell, change the commented-out line, and predict the result. Expected with the default inputs: market $1,596,921, mattress $120,000, $364,269 in today's dollars. Start-age race: $1,596,921 / $702,856 / $300,059. Buffett's rate: 32.4% a year.
-
-**Closing question (sample answer):** Be very suspicious. Nobody can guarantee any return, and almost no one has matched Buffett's rate for decades; even he had losing years. A "guaranteed" high return is a classic sign of a scam (Bernie Madoff promised steady returns).
