@@ -45,6 +45,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Real return== | Your return after subtracting inflation |
 | ==Time horizon== | How long you plan to stay invested |
 | ==Dollar-cost averaging== | Investing the same amount on a regular schedule, no matter the price |
+| ==Rule of 72== | 72 ÷ yearly return ≈ years for money to double |
 
 ## Session 4 · SpaceX & Private Capital
 

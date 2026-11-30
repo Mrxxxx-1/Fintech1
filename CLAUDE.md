@@ -7,7 +7,7 @@ Public MkDocs Material site (deployed to GitHub Pages at https://mrxxxx-1.github
 - **Session 1 is the finished exemplar.** Sessions 2–10 are skeletons with `!!! todo` blocks to replace.
 - Sessions 11–16 are free project time, with no per-session pages, milestones or checklists (every student moves at their own pace). The single page `docs/capstone/index.md` holds project ideas for reference only (Portfolio Dashboard, Company Teardown, Start-Early Money App, Crypto vs. Stocks). Students use any tools, AI included; no template, setup steps or Python requirement.
 - `docs/resources/` (setup, AI protocol, glossary).
-- `instructor/` (outside `docs/`, not built): pacing in `instructor/README.md`; sample answers and lab reference solutions in `instructor/NN-slug.md`; project-sprint notes and grading in `instructor/capstone.md`. The repo is public, so instructors read these as files; they just never appear on the site.
+- `instructor/` (outside `docs/`, not built): pacing in `instructor/README.md`; sample answers and lab notes in `instructor/NN-slug.md`; project-sprint notes and grading in `instructor/capstone.md`. The repo is public, so instructors read these as files; they just never appear on the site.
 
 ## Less is more (every page)
 Students said the site felt too AI-generated. Don't add sections that describe the course itself (format, rhythm, who it's for, agendas, recaps). Only add content students learn from. When unsure, leave it out.
@@ -21,14 +21,15 @@ Students said the site felt too AI-generated. Don't add sections that describe t
 6. Write a short sample answer for every question or prompt (Think About It, Discussion) in `instructor/NN-slug.md`, **never on the site**. Students said the pages felt too AI-generated with answers shown.
 
 ## Exercises pages (Sessions 1–10)
-Every one has a **Describe → Generate → Understand** challenge: plain-English `# DESCRIBE` comments first, then the AI prompt template, then a variable table students explain aloud. Put the tested reference solution in `instructor/NN-slug.md` under `## Lab reference solution`, never on the page.
+Just the title, a one-sentence goal, the "Open the lab in Colab" button and the "Save a copy" line. Everything else lives in the notebook. No starter code, steps, AI prompts, stretch or checklists on the page.
 
 ## Student labs (separate public repo)
-- Starter notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`). Reference solutions live in `instructor/`; keep the labs repo to starters only.
+- Notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`).
+- Notebook style (match the instructor's own Colab): about 5 code cells, each starting `# Cell N: Short Title`, short comments, working code students run and tweak (a commented-out alternative line to try), then one markdown cell with a single closing question in quotes. No markdown explanations, step tables, AI prompts, checklists or teach-backs. Expected outputs and the question's sample answer go in `instructor/NN-slug.md` under `## Lab`.
 - Sessions 1–9: Colab notebooks (`notebooks/NN-slug.ipynb`), linked by an "Open the lab in Colab" button on each Exercises page. Session 10: GitHub Codespaces button.
 - Labs load data only through `fintech_data.py` (`load_prices`, `load_ohlcv`, `load_table`), which falls back to `data/*.csv` when Yahoo is blocked.
 
 ## Checks
 - `mkdocs build --strict` must pass (CI runs it).
-- Run any Python in reference solutions before committing. Execute lab notebooks' starter cells after changing them.
+- Execute every lab notebook top to bottom after changing it, and check the outputs match `instructor/NN-slug.md`.
 - Case-study figures (SpaceX/SPCX, Unitree/688836.SS) come from the instructor's plan; mark unverified numbers instead of inventing them.

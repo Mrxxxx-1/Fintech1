@@ -10,8 +10,8 @@ One file per session, `NN-slug.md`, with sample answers for every question on th
 |------|---------------------|-------|
 | 0:00–0:25 | Lesson · Big Ideas | Ask the Think About It questions before explaining |
 | 0:25–0:45 | Lesson · Case Study | Discussion questions |
-| 0:45–1:00 | Exercises page | Describe 5 min · Generate 5 min · Understand 5 min. Stretch challenges are homework |
+| 0:45–1:00 | Exercises page | Open the Colab, run the cells together, change the commented-out lines, end on the closing question |
 
-The lab is the flexible part. If concepts or the case run long, cut the lab down to the Describe step and assign the rest.
+The lab is the flexible part. If concepts or the case run long, run the first cells together and assign the rest.
 
 Sessions 11–16 are build sessions: see [capstone.md](capstone.md).
