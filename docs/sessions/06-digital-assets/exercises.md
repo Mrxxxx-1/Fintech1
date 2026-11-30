@@ -71,14 +71,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Explain how the Session 1 double-spend problem is solved without a bank in Bitcoin.
 - [ ] Show the volatility chart and explain what it means that BTC's line sits far above SPY's.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

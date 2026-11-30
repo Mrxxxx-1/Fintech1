@@ -72,14 +72,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Explain why the log-scale view tells a fairer story for long time periods.
 - [ ] Explain the difference between total growth % and CAGR using your chart.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

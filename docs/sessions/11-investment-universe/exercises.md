@@ -72,14 +72,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Pitch the investment thesis in 60 seconds and justify each asset in the basket.
 - [ ] Explain how the loader handles a ticker that doesn't exist or a market holiday.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

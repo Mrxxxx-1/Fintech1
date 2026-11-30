@@ -72,14 +72,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Demo the app live and explain each control from a user's point of view.
 - [ ] Explain what happens, line by line, when the user changes the ticker.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

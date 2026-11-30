@@ -71,14 +71,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Explain to a friend why owning one share of SPY means owning a sliver of 500 companies.
 - [ ] Show the top-10 table and explain how market cap is calculated and why price alone is misleading.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

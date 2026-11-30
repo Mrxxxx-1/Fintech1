@@ -1,27 +1,6 @@
 # Session 15 · Dashboard Polishing & Thesis Defense Prep
 
-!!! abstract "Session at a glance"
-    | | |
-    |---|---|
-    | **Phase** | Capstone |
-    | **Big idea** | Data only persuades when it's wrapped in a clear, honest narrative |
-    | **Key terms** | ==investment narrative==, ==stress test==, ==edge case==, ==risk disclosure== |
-    | **Anchor case** | Full platform dry-run |
-    | **Lab** | Finalize the Streamlit layout and build the 8-slide presentation → [Exercises](exercises.md) |
-
-## Today's Plan
-
-| Block | What happens |
-|-------|--------------|
-| Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
-| Anchor Case Teardown | Full platform dry-run |
-| Break | Screens off |
-| Guided Python & AI Lab | Finalize the Streamlit layout and build the 8-slide presentation |
-| Teach-Back & Preview | Each student explains one idea in 3 minutes |
-
----
-
-## 1 · Concept Intro
+## Big Ideas
 
 Concept path for today:
 
@@ -54,42 +33,16 @@ flowchart LR
 !!! todo "Write this concept"
     2–4 sentences explaining ==risk disclosure==, then a `mermaid` diagram or a compact table.
 
-### Socratic Questions
+### Think About It
 
 !!! todo "Add 3 questions"
     Questions that make students predict or argue *before* the explanation.
 
 ---
 
-## 2 · Anchor Case Teardown
+## Case Study
 
 **Case:** Full platform dry-run
 
 !!! todo "Build the teardown"
-    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts, one tagged for each student.
-
----
-
-## 3 · Break
-
-:material-coffee: Screens off.
-
----
-
-## 4 · Guided Python & AI Lab
-
-Finalize the Streamlit layout and build the 8-slide presentation. Full instructions are on the [Exercises](exercises.md) page.
-
----
-
-## 5 · Teach-Back & Preview
-
-Each student picks one prompt and explains it in 3 minutes, without notes.
-
-| # | Teach-back prompt |
-|---|-------------------|
-| 1 | "Present the first 3 slides as if it were the real showcase." |
-| 2 | "Demo two edge cases and show the app handling them gracefully." |
-
-!!! question "Preview: Session 16 · Final Portfolio & Research Showcase"
-    TODO: one-sentence hook for next session.
+    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts.

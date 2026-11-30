@@ -71,14 +71,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Tell the story of one crash and explain what a panic-seller missed in the recovery.
 - [ ] Show the drawdown chart and explain why the 60/40 line falls less deep.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

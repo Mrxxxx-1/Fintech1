@@ -1,27 +1,6 @@
 # Session 1 · What is Money & How Does FinTech Move It?
 
-!!! abstract "Session at a glance"
-    | | |
-    |---|---|
-    | **Phase** | Foundations |
-    | **Big idea** | Money is a shared agreement, and moving it costs a fee that FinTech companies compete to shrink |
-    | **Key terms** | ==fiat currency==, ==fractional-reserve banking==, ==payment rails==, ==interchange fee== |
-    | **Anchor case** | Stripe, PayPal, Apple Pay |
-    | **Lab** | Build a digital ledger in Python → [Exercises](exercises.md) |
-
-## Today's Plan
-
-| Block | What happens |
-|-------|--------------|
-| Concept Intro & Socratic Discussion | Money-evolution timeline, reserve-lending table, card-swipe journey |
-| Anchor Case Teardown | Stripe / PayPal / Apple Pay teardown; fee split on a $100 purchase |
-| Break | Screens off |
-| Guided Python & AI Lab | Build a ledger with `transfer()` logic and a double-spend check |
-| Teach-Back & Preview | Each student explains one idea in 3 minutes |
-
----
-
-## 1 · Concept Intro
+## Big Ideas
 
 ### From Barter to Fiat
 
@@ -85,20 +64,15 @@ Every company on the rails charges a slice, and the merchant pays for all of it.
 
 *Splits are illustrative; real interchange varies by card type and merchant category.*
 
-### Socratic Questions
+### Think About It
 
 1. If a $20 bill costs a few cents to print, why is it worth $20?
 2. What would happen if every customer of one bank asked for their cash on the same day?
 3. The merchant pays the fee, so who *really* pays it in the end?
 
-??? success "Sample answers"
-    1. The paper is almost worthless; the $20 comes from trust. Everyone expects others to accept it, and the government declares it ==legal tender== and takes it for taxes. If that trust breaks (as in hyperinflations), the same bill buys almost nothing.
-    2. The bank can't pay everyone, because most deposits were lent out and only the ==reserves== sit in the vault. This is a ==bank run==: the bank must sell assets fast or fail, even if its loans are good. Silicon Valley Bank failed this way in March 2023.
-    3. Customers do. Shops build the fee into their prices, so everyone pays a little more, including people paying cash. Cash payers end up helping fund card rewards.
-
 ---
 
-## 2 · Anchor Case Teardown
+## Case Study
 
 Use the four-question teardown on each company, then compare.
 
@@ -117,56 +91,13 @@ flowchart LR
 | **Revenue model** | ==Transaction fee== on every payment | Transaction fees + interest on held balances | Fee from banks, plus iPhone ==ecosystem lock-in== |
 | **Moat** | Developer tools; switching is painful | Two-sided network of buyers + sellers | Hardware control (only Apple's chip can tap) |
 
-### Discussion Prompts
+### Discussion
 
 - All three are "tollbooths" on the payment rails. Which tollbooth is hardest to remove? Why?
 - Apple Pay doesn't charge merchants. How does Apple still make money?
 - If Stripe processed $1 trillion in a year at a ~0.5% net take, what's its revenue?
 
-??? success "Sample answers"
-    - **Hardest to remove:** the card network (Visa/Mastercard). You can swap Stripe for another gateway, or skip Apple Pay and tap the card, but almost every card payment still crosses Visa or Mastercard. Banks and merchants are both locked in, which is a two-sided ==network effect==. A strong student might argue for Apple instead: it controls the only tap chip on the iPhone.
-    - **Apple Pay:** card-issuing banks pay Apple a small slice of each purchase (reported at about 0.15% on credit cards). It also keeps people buying iPhones, because their cards and payments live there (==ecosystem lock-in==).
-    - **Stripe revenue:** $1,000,000,000,000 × 0.005 = **$5 billion**. A tiny fee on huge volume adds up to a big business.
-
 ---
-
-## 3 · Break
-
-:material-coffee: Screens off.
-
----
-
-## 4 · Guided Python & AI Lab
-
-Build a ==digital ledger== with a Python dictionary: track balances, move money, and block ==double-spending==. Full instructions are on the [Exercises](exercises.md) page.
-
-```mermaid
-flowchart LR
-    R[Transfer request] --> V{Amount > 0?}
-    V -- No --> X1[Reject]
-    V -- Yes --> B{Sender balance ≥ amount?}
-    B -- No --> X2[Decline: double-spend blocked]
-    B -- Yes --> U[Subtract from sender<br/>Add to receiver]
-    U --> H[Write to history]
-```
-
----
-
-## 5 · Teach-Back & Preview
-
-Each student picks one prompt and explains it in 3 minutes, without notes.
-
-| # | Teach-back prompt |
-|---|-------------------|
-| 1 | "Walk me through a $100 coffee purchase. Who touches the money, and where does the $3.20 go?" |
-| 2 | "Show me your ledger. Prove that Alice can't spend the same $80 twice, and that no money was created or destroyed." |
-
-??? success "Sample answers"
-    1. I tap my card, and the coffee shop sends the request to Stripe. Stripe routes it to Visa, and Visa asks my bank whether I can pay $100. The bank approves in about 2 seconds, but the money actually settles 1–2 days later. Of the $3.20 fee, about $1.80 goes to my bank (==interchange fee==), $0.15 to Visa and $1.25 to Stripe, so the shop keeps **$96.80**.
-    2. Alice starts with $100. Her first $80 transfer is approved, leaving her $20. The second is declined because $20 < $80, so the double-spend is blocked. The ledger only ever moves money: the total starts at $150 (100 + 50 + 0 + 0) and ends at $150 (20 + 30 + 96.80 + 3.20).
-
-!!! question "Preview: Session 2 · Capital vs. Labor"
-    You can earn money by working an hour, or by *owning* a piece of the coffee shop. Next time: why owners usually win over decades.
 
 !!! info "Go deeper (optional)"
     :material-youtube: **Watch:** [The Money Squeeze That's Choking the Economy](https://youtube.com/watch?v=9eBM5IF_bco) (Casual Finance)

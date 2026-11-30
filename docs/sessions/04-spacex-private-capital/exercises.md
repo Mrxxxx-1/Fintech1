@@ -71,14 +71,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Explain why SpaceX ran tender offers instead of going public for so long.
 - [ ] Show how a founder can own a smaller % but a much more valuable stake after five rounds.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

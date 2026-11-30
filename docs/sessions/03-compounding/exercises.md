@@ -72,14 +72,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Use the chart to explain why starting at 15 beats starting at 25, even with the same monthly amount.
 - [ ] Walk through one loop iteration and explain what changes when the return goes from 6% to 10%.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```
