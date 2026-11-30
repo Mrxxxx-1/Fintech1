@@ -2,21 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["earnings report"]
-    C1["expectations"]
-    C2["sentiment"]
-    C3["hype"]
-    C4["fundamentals"]
-    C5["free cash flow"]
-    C6["10-K"]
-    C7["earnings call"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7
-```
-
 ### Key Formula
 
 \[

@@ -2,21 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["hardware margin"]
-    C1["IPO pricing"]
-    C2["public float"]
-    C3["oversubscription"]
-    C4["IPO pop"]
-    C5["price discovery"]
-    C6["P/E ratio"]
-    C7["P/S ratio"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7
-```
-
 ### Key Formula
 
 \[

@@ -2,13 +2,6 @@
 
 Sessions 1–10 build literacy in ==money==, ==markets==, ==business models==, ==digital assets== and ==valuation==. Each session pairs one big concept with one real company or market event. By Session 10, every student can turn a Python script into an interactive web app.
 
-```mermaid
-flowchart LR
-    M[Money & Rails<br/>S1] --> O[Ownership<br/>S2] --> C[Compounding<br/>S3]
-    C --> PC[Private Capital<br/>S4] --> IPO[IPO Mania<br/>S5] --> D[Digital Assets<br/>S6]
-    D --> R[Risk<br/>S7] --> B[Business Models<br/>S8] --> AI[AI Research<br/>S9] --> V[Visualization<br/>S10]
-```
-
 | # | Lesson | Exercises | Lab focus |
 |---|--------|-----------|-----------|
 | 1 | [Money & FinTech](01-money-and-fintech/lesson.md) | [Lab](01-money-and-fintech/exercises.md) | Digital ledger in Python |

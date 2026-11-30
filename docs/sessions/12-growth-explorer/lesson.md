@@ -2,18 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["normalized return"]
-    C1["total return"]
-    C2["reinvestment"]
-    C3["log scale"]
-    C4["CAGR"]
-    C0 --> C1 --> C2 --> C3 --> C4
-```
-
 ### Key Formula
 
 \[

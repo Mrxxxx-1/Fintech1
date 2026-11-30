@@ -2,19 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["revenue growth"]
-    C1["profitability"]
-    C2["segment breakdown"]
-    C3["valuation milestone"]
-    C4["P/S ratio"]
-    C5["P/E ratio"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5
-```
-
 ### Key Formula
 
 \[

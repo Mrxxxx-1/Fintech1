@@ -2,17 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["investment thesis"]
-    C1["trade-off"]
-    C2["risk disclosure"]
-    C3["thesis defense"]
-    C0 --> C1 --> C2 --> C3
-```
-
 ### Investment thesis
 
 !!! todo "Write this concept"

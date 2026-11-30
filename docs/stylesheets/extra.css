@@ -32,3 +32,17 @@
 
 /* Tighter tables */
 .md-typeset table:not([class]) th { white-space: nowrap; }
+
+/* ---- TV readability: pages are projected on a TV in class ---- */
+/* Use the whole screen width on desktop (the table of contents sits in the left sidebar). */
+@media screen and (min-width: 76.25em) {
+  .md-grid { max-width: none; }
+}
+/* Larger body text; tables and boxes match it instead of shrinking. */
+.md-typeset { font-size: 1.1rem; }
+.md-typeset table:not([class]),
+.md-typeset .admonition,
+.md-typeset details { font-size: 1rem; }
+/* Mermaid draws labels at 16px; scale diagrams up so labels match body text.
+   Diagrams wider than the page still shrink to fit, so keep them narrow. */
+.md-typeset .mermaid { zoom: 1.5; }

@@ -2,21 +2,6 @@
 
 ## Big Ideas
 
-Concept path for today:
-
-```mermaid
-flowchart LR
-    C0["digital scarcity"]
-    C1["blockchain"]
-    C2["cryptographic hash"]
-    C3["Proof of Work"]
-    C4["Proof of Stake"]
-    C5["smart contract"]
-    C6["stablecoin"]
-    C7["volatility"]
-    C0 --> C1 --> C2 --> C3 --> C4 --> C5 --> C6 --> C7
-```
-
 ### Key Formula
 
 \[
