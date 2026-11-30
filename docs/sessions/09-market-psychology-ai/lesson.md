@@ -89,6 +89,15 @@ flowchart LR
 !!! todo "Add 3 questions"
     Questions that make students predict or argue *before* the explanation.
 
+### Watch & Discuss
+
+Howard Marks says beating the market takes ==second-level thinking==: asking not just "is this good?" but "what does everyone else already believe, and are they wrong?" Watch the clips, then answer the questions.
+
+| Clip | Ask yourself |
+|------|--------------|
+| [:simple-youtube: Second-level thinking](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=506s){ target="_blank" } (8:26 to 10:21) | If good news is already expected, why can a stock fall on it? |
+| [:simple-youtube: AI hurtles ahead](https://www.youtube.com/watch?v=Kp__G0eUyIc){ target="_blank" } (0:00 to 8:26) | Is today's AI excitement ==hype==, ==fundamentals==, or both? |
+
 ---
 
 ## 2 · Anchor Case Teardown

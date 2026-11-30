@@ -83,6 +83,14 @@ flowchart LR
 !!! todo "Add 3 questions"
     Questions that make students predict or argue *before* the explanation.
 
+### Watch & Discuss
+
+Howard Marks, co-founder of Oaktree Capital, explains how his firm raised billions just before 2008 and invested while everyone else panicked. Watch the clip, then answer the questions.
+
+| Clip | Ask yourself |
+|------|--------------|
+| [:simple-youtube: Investing through the end of the world](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=621s){ target="_blank" } (10:21 to 20:22) | Why is a crash the best time to buy, and why does it feel like the worst? |
+
 ---
 
 ## 2 · Anchor Case Teardown
