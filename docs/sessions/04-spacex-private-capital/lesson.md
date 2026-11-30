@@ -1,27 +1,6 @@
 # Session 4 · Unicorns & Private Capital: SpaceX
 
-!!! abstract "Session at a glance"
-    | | |
-    |---|---|
-    | **Phase** | Case Analysis |
-    | **Big idea** | Private companies raise capital in rounds, each one resetting the valuation and diluting earlier owners |
-    | **Key terms** | ==venture capital==, ==seed round==, ==pre-money valuation==, ==post-money valuation==, ==share dilution== |
-    | **Anchor case** | SpaceX: tender offers to Nasdaq listing (SPCX) |
-    | **Lab** | Model share dilution, valuation step-ups, and revenue segment splits → [Exercises](exercises.md) |
-
-## Today's Plan
-
-| Block | What happens |
-|-------|--------------|
-| Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
-| Anchor Case Teardown | SpaceX: tender offers to Nasdaq listing (SPCX) |
-| Break | Screens off |
-| Guided Python & AI Lab | Model share dilution, valuation step-ups, and revenue segment splits |
-| Teach-Back & Preview | Each student explains one idea in 3 minutes |
-
----
-
-## 1 · Concept Intro
+## Big Ideas
 
 Concept path for today:
 
@@ -90,14 +69,14 @@ flowchart LR
 !!! todo "Write this concept"
     2–4 sentences explaining ==IPO==, then a `mermaid` diagram or a compact table.
 
-### Socratic Questions
+### Think About It
 
 !!! todo "Add 3 questions"
     Questions that make students predict or argue *before* the explanation.
 
 ---
 
-## 2 · Anchor Case Teardown
+## Case Study
 
 **Case:** SpaceX: tender offers to Nasdaq listing (SPCX)
 
@@ -125,30 +104,4 @@ flowchart LR
     The revenue and profit numbers were lost from the source doc. Fill them in from the S-1.
 
 !!! todo "Build the teardown"
-    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts, one tagged for each student.
-
----
-
-## 3 · Break
-
-:material-coffee: Screens off.
-
----
-
-## 4 · Guided Python & AI Lab
-
-Model share dilution, valuation step-ups, and revenue segment splits. Full instructions are on the [Exercises](exercises.md) page.
-
----
-
-## 5 · Teach-Back & Preview
-
-Each student picks one prompt and explains it in 3 minutes, without notes.
-
-| # | Teach-back prompt |
-|---|-------------------|
-| 1 | "Explain why SpaceX ran tender offers instead of going public for so long." |
-| 2 | "Show how a founder can own a smaller % but a much more valuable stake after five rounds." |
-
-!!! question "Preview: Session 5 · Hardware Economics & IPO Mania: Unitree"
-    TODO: one-sentence hook for next session.
+    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts.

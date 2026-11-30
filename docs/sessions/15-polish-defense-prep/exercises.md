@@ -72,14 +72,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Present the first 3 slides as if it were the real showcase.
 - [ ] Demo two edge cases and show the app handling them gracefully.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

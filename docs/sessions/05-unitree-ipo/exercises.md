@@ -71,14 +71,8 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] Explain what an IPO 'pop' is and who benefits and who takes the risk.
 - [ ] Show the P/E chart and explain what it means to pay a very high multiple of earnings.
 - [ ] I changed one input and correctly predicted the result.
-
-??? success "Instructor reference solution"
-
-    ```python
-    # TODO: tested reference solution
-    ```

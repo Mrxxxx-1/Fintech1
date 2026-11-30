@@ -5,7 +5,7 @@ hide:
 
 # Mindset-First FinTech & Investing
 
-A 16-session course on how ==capital== moves, how technology gets financed, and how ==ownership== builds long-term wealth. Python and AI are our *visual laboratories*, not the main event. Every session ends with a student explaining the idea in their own words.
+A 16-session course on how ==capital== moves, how technology gets financed, and how ==ownership== builds long-term wealth. Python and AI are our *visual laboratories*, not the main event.
 
 ## The Five Pillars
 
@@ -47,20 +47,10 @@ flowchart LR
 | 15 | Capstone | [Dashboard Polish & Thesis Defense Prep](sessions/15-polish-defense-prep/lesson.md) | Full dry-run |
 | 16 | Capstone | [Final Portfolio & Research Showcase](sessions/16-final-showcase/lesson.md) | Showcase |
 
-## Every Session, Same Rhythm
-
-| Block | What happens |
-|-------|--------------|
-| :material-forum: Concept Intro & Socratic Discussion | Big idea, one diagram, questions before answers |
-| :material-magnify: Real-World Anchor Case Teardown | Dissect a real company or market event |
-| :material-coffee: Break | Screens off |
-| :material-language-python: Guided Python & AI Lab | Describe → Generate → Understand |
-| :material-presentation: Teach-Back & Preview | 3-minute student explanation + next-session hook |
-
 ## Who It's For
 
 | | |
 |---|---|
 | **Students** | High school students; no finance or coding background needed |
-| **Format** | 16 sessions, individually or in small groups |
+| **Format** | 16 one-hour sessions, individually or in small groups |
 | **You'll leave with** | A live investment-research dashboard and the vocabulary to defend it |

@@ -1,27 +1,6 @@
 # Session 13 · Valuation & Case Study Teardown Module
 
-!!! abstract "Session at a glance"
-    | | |
-    |---|---|
-    | **Phase** | Capstone |
-    | **Big idea** | Prospectus numbers become insight when they're turned into side-by-side visuals |
-    | **Key terms** | ==revenue growth==, ==profitability==, ==segment breakdown==, ==valuation milestone==, ==P/S ratio== |
-    | **Anchor case** | Comparative corporate teardown: SpaceX vs. Unitree |
-    | **Lab** | Integrate SpaceX and Unitree financial cards and segment charts → [Exercises](exercises.md) |
-
-## Today's Plan
-
-| Block | What happens |
-|-------|--------------|
-| Concept Intro & Socratic Discussion | Opening question, then each key idea with one diagram or table |
-| Anchor Case Teardown | Comparative corporate teardown: SpaceX vs. Unitree |
-| Break | Screens off |
-| Guided Python & AI Lab | Integrate SpaceX and Unitree financial cards and segment charts |
-| Teach-Back & Preview | Each student explains one idea in 3 minutes |
-
----
-
-## 1 · Concept Intro
+## Big Ideas
 
 Concept path for today:
 
@@ -72,42 +51,16 @@ P/S = \frac{\text{Market Cap}}{\text{Revenue}} \qquad P/E = \frac{\text{Market C
 !!! todo "Write this concept"
     2–4 sentences explaining ==P/E ratio==, then a `mermaid` diagram or a compact table.
 
-### Socratic Questions
+### Think About It
 
 !!! todo "Add 3 questions"
     Questions that make students predict or argue *before* the explanation.
 
 ---
 
-## 2 · Anchor Case Teardown
+## Case Study
 
 **Case:** Comparative corporate teardown: SpaceX vs. Unitree
 
 !!! todo "Build the teardown"
-    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts, one tagged for each student.
-
----
-
-## 3 · Break
-
-:material-coffee: Screens off.
-
----
-
-## 4 · Guided Python & AI Lab
-
-Integrate SpaceX and Unitree financial cards and segment charts. Full instructions are on the [Exercises](exercises.md) page.
-
----
-
-## 5 · Teach-Back & Preview
-
-Each student picks one prompt and explains it in 3 minutes, without notes.
-
-| # | Teach-back prompt |
-|---|-------------------|
-| 1 | "Compare the two business models in under 2 minutes using only your cards and charts." |
-| 2 | "Change the valuation live and explain what the new multiple means." |
-
-!!! question "Preview: Session 14 · Risk, Drawdown & Volatility Module"
-    TODO: one-sentence hook for next session.
+    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts.

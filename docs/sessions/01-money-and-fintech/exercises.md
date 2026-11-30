@@ -13,6 +13,16 @@ Click **File → Save a copy in Drive** first so your work is saved. Other optio
 - Prove a double-spend attempt gets declined
 - Print the ledger and transaction history clearly
 
+```mermaid
+flowchart LR
+    R[Transfer request] --> V{Amount > 0?}
+    V -- No --> X1[Reject]
+    V -- Yes --> B{Sender balance ≥ amount?}
+    B -- No --> X2[Decline: double-spend blocked]
+    B -- Yes --> U[Subtract from sender<br/>Add to receiver]
+    U --> H[Write to history]
+```
+
 ## Starter Code
 
 ```python
@@ -105,52 +115,9 @@ Fill in this table, then explain each row aloud to the instructor.
 
 ---
 
-## Teach-Back Checklist
+## Check Yourself
 
 - [ ] I can explain why the balance check stops ==double-spending==.
 - [ ] I can show that the total money in the ledger never changed.
 - [ ] I can say how much a coffee shop really receives from a $100 card payment.
 - [ ] I can name one way a real bank ledger is more complicated than ours.
-
-??? success "Instructor reference solution"
-
-    ```python
-    ledger = {"Alice": 100.00, "Bob": 50.00, "CoffeeShop": 0.00, "Stripe": 0.00}
-    history = []
-
-
-    def transfer(sender, receiver, amount):
-        # 1. Reject zero or negative amounts
-        if amount <= 0:
-            print(f"REJECTED: amount must be positive (got {amount})")
-            return False
-        # 2. Check the sender has enough money (no double-spending)
-        balance = ledger.get(sender, 0)
-        if balance < amount:
-            print(f"DECLINED: {sender} has ${balance:.2f}, needs ${amount:.2f}")
-            return False
-        # 3. Move the money
-        ledger[sender] -= amount
-        ledger[receiver] = ledger.get(receiver, 0) + amount
-        # 4. Record it
-        history.append({"from": sender, "to": receiver, "amount": amount})
-        print(f"APPROVED: {sender} -> {receiver} ${amount:.2f}")
-        return True
-
-
-    def card_payment(customer, merchant, amount, pct=0.029, flat=0.30):
-        fee = round(amount * pct + flat, 2)
-        if not transfer(customer, merchant, amount):
-            return False
-        transfer(merchant, "Stripe", fee)
-        print(f"  Merchant keeps ${amount - fee:.2f} after a ${fee:.2f} fee")
-        return True
-
-
-    start_total = sum(ledger.values())
-    transfer("Alice", "Bob", 80)          # APPROVED
-    transfer("Alice", "Bob", 80)          # DECLINED (Alice has $20)
-    card_payment("Bob", "CoffeeShop", 100)  # Coffee shop keeps $96.80
-    print(ledger)  # {'Alice': 20.0, 'Bob': 30.0, 'CoffeeShop': 96.8, 'Stripe': 3.2}
-    print("Money conserved:", round(sum(ledger.values()), 2) == round(start_total, 2))
-    ```
