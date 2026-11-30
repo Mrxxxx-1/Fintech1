@@ -43,6 +43,7 @@
 .md-typeset table:not([class]),
 .md-typeset .admonition,
 .md-typeset details { font-size: 1rem; }
+.md-typeset .tabbed-labels > label { font-size: 0.9rem; }
 /* Mermaid draws labels at 16px; scale diagrams up so labels match body text.
    Diagrams wider than the page still shrink to fit, so keep them narrow. */
 .md-typeset .mermaid { zoom: 1.5; }

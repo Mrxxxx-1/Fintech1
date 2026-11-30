@@ -1,61 +1,68 @@
-# Phase 2 · Capstone Sprint: "My Future Tech & Investment Lab"
+# Your Project
 
-Across Sessions 11–16 each student (or team) builds **one** browser-based research dashboard in ==Streamlit==. It compares a ==multi-asset portfolio==, tears down SpaceX and Unitree, and shows the ==risk== behind every return. The sprint ends with a 15-minute live ==thesis defense==.
+Pick one project and build it with any tools you like, AI included. The projects below are only ideas: change them or pitch your own.
 
-## Sprint Milestones
+## Start With a Question
 
-```mermaid
-flowchart LR
-    S11["S11<br/>Universe &<br/>Data Pipeline"] --> S12["S12<br/>Growth &<br/>Compounding Tab"]
-    S12 --> S13["S13<br/>Case Study<br/>Teardown Tab"]
-    S13 --> S14["S14<br/>Risk & Allocation<br/>Tab"]
-    S14 --> S15["S15<br/>Stress-Test &<br/>Slides"]
-    S15 --> S16["S16<br/>Live Showcase &<br/>Defense"]
-```
+A project starts with a question you can answer with data. Vague questions lead to vague apps; a specific question tells you exactly which chart to build.
 
-| Session | Objective | Interface & story | Data & math |
-|---------|-----------|-------------------|-------------|
-| [11](../sessions/11-investment-universe/lesson.md) | Define the research question and set up the repo | Streamlit sidebar: tickers + date range | `yfinance` loader for ==OHLCV== data |
-| [12](../sessions/12-growth-explorer/lesson.md) | Show how assets grow wealth over years | Plotly line chart, hover tooltips, log/linear toggle | ==Normalized return== function ($100 at Day 0) |
-| [13](../sessions/13-case-teardown/lesson.md) | Embed SpaceX & Unitree analysis | Segment charts & business model cards | Valuation ratio calculators |
-| [14](../sessions/14-risk-simulator/lesson.md) | Show that return always comes with risk | Portfolio allocation slider | ==Drawdown== & rolling ==volatility== formulas |
-| [15](../sessions/15-polish-defense-prep/lesson.md) | Stress-test and craft the narrative | "Investment Takeaways" section, 8-slide deck | End-to-end data checks |
-| [16](../sessions/16-final-showcase/lesson.md) | Present and defend | Business narrative & UX walkthrough | Data & math walkthrough |
+| Too vague | Specific |
+|-----------|----------|
+| "Is crypto good?" | "Did $1,000 in Bitcoin since 2018 beat $1,000 in SPY, and how far did each fall?" |
+| "Tell me about Netflix." | "How does Netflix make money, and how much of each dollar does it keep?" |
+| "Saving is important." | "How much more do I have at 65 if I start saving $200 a month at 15 instead of 25?" |
 
-## Two Workstreams, One Dashboard
+## Pick a Project
 
-Every dashboard needs both workstreams. A solo student does both; a team can split them, but everyone must be able to explain the whole app at the defense.
+| Project | The question it answers | Builds on |
+|---------|-------------------------|-----------|
+| **Portfolio Dashboard** | "If I'd put $1,000 into my picks, how would it have grown, and how bad were the drops?" | Sessions 2, 3, 7, 10 |
+| **Company Teardown** | "How does this company make money, and is its price reasonable?" | Sessions 4, 5, 8 |
+| **Start-Early Money App** | "How much does starting to invest at 15 instead of 25 change my future?" | Session 3 |
+| **Crypto vs. Stocks** | "Is Bitcoin worth the ride compared with the stock market?" | Sessions 6, 7 |
 
-| Dimension | Interface & story | Data & math |
-|-----------|-------------------|-------------|
-| **Focus** | User experience, case studies & business narrative | Data pipelines, multi-asset calculations & metric engine |
-| **Key pieces** | Streamlit tabs, layout, Plotly charts, SpaceX & Unitree teardowns, slide deck | `yfinance` loader, compound growth models, drawdown & return math, metric cards |
-| **Quality bar** | Visually engaging, intuitive, explains *why* businesses succeed | Accurate, robust to missing dates, cleanly structured |
+## Project Ideas
 
-## Suggested Asset Basket
+=== "Portfolio Dashboard"
 
-| Slot | Example ticker | Represents |
-|------|----------------|------------|
-| Broad market | `SPY` | The whole U.S. large-cap economy |
-| Tech mega-cap | `NVDA` | AI hardware leader |
-| Frontier space / AI | `SPCX` | SpaceX (post-IPO) |
-| Embodied AI | `688836.SS` | Unitree Robotics |
-| Digital asset | `BTC-USD` | Bitcoin |
+    | Could include | Go further |
+    |-----------|---------------|
+    | Pick 3–5 assets and a start date | A ==portfolio weight== slider that combines the picks into one line |
+    | Line chart of $1,000 growing in each asset (==normalized return==) | ==Log scale== toggle |
+    | Table of total return and ==maximum drawdown== per asset | ==CAGR== for each asset |
+    | A 2–3 sentence takeaway | Mark a crash (2008, 2020, 2022) on the chart |
 
-## Assessment
+    Data: daily prices from Yahoo Finance, e.g. `SPY`, `NVDA`, `BTC-USD`
 
-| Evaluation area | Weight | Focus |
-|-----------------|--------|-------|
-| Classroom participation & labs | ==TBD== | Discussion engagement, weekly notebook exercises |
-| Case study insights | ==TBD== | Explaining SpaceX, Unitree, Stripe business models & valuation |
-| Capstone dashboard prototype | ==TBD== | Working Streamlit app covering compounding, risk & corporate financials |
-| Final showcase & defense | ==TBD== | Clear 15-minute presentation + conceptual Q&A |
+=== "Company Teardown"
 
-!!! todo "Fill in weights"
-    The source plan's assessment weights didn't survive extraction. Add the percentages here.
+    | Could include | Go further |
+    |-----------|---------------|
+    | One company you're curious about | Compare it side by side with a second company |
+    | Business-model card: customer, friction removed, who pays, ==moat== | ==P/S ratio== from market cap and revenue |
+    | Price chart and ==market capitalization== | Add SpaceX (`SPCX`) or Unitree (`688836.SS`) |
+    | Revenue and ==gross margin== bar chart, plus a takeaway | Show how the price reacted to the last earnings report |
 
-## Sample Defense Questions
+    Data: the company's annual report and its price history on Yahoo Finance
 
-1. Why did Unitree's stock surge on day one, and what are the risks of buying at a very high ==P/E multiple==?
-2. How does Starlink's ==recurring revenue== model support SpaceX's long-term valuation?
-3. Why is ==compounding== over 30 years more powerful than trying to ==time the market==?
+=== "Start-Early Money App"
+
+    | Could include | Go further |
+    |-----------|---------------|
+    | Inputs for monthly savings, yearly return and years invested | Goal mode: "How much per month to reach $1 million?" |
+    | Line chart of the balance for three starting ages (15, 25, 35) | Compare with a savings account rate |
+    | Metric cards with each final amount | Show how much was saved vs. how much was ==compound growth== |
+    | The result in today's dollars, after ==inflation== | Let the user type their own starting age |
+
+    Data: none needed. It's all the compounding formula from Session 3.
+
+=== "Crypto vs. Stocks"
+
+    | Could include | Go further |
+    |-----------|---------------|
+    | Growth chart of $1,000 in `BTC-USD`, `ETH-USD` and `SPY` | A mix slider, e.g. 90% SPY + 10% BTC |
+    | Rolling ==volatility== chart | Date picker to zoom in on a crash such as 2022 |
+    | Table of total return and ==maximum drawdown== | Add gold or bonds (`TLT`) as a fourth line |
+    | A verdict: is the extra return worth the extra risk? | A "worst month" for each asset |
+
+    Data: daily prices from Yahoo Finance for `BTC-USD`, `ETH-USD` and `SPY`

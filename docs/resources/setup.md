@@ -1,16 +1,15 @@
 # Setup Guide
 
-Labs run in the browser, so nobody installs anything. Sessions 1–9 use ==Google Colab== notebooks. Sessions 10–16 use ==GitHub Codespaces==, a full coding workspace that can run Streamlit apps.
+Labs run in the browser, so nobody installs anything. Sessions 1–9 use ==Google Colab== notebooks. Session 10 uses ==GitHub Codespaces==, a full coding workspace that can run Streamlit apps.
 
 ```mermaid
 flowchart LR
     A["Sessions 1–9<br/>Google Colab<br/>(Google account)"] --> B["Session 10<br/>Codespace on the labs repo<br/>(GitHub account)"]
-    B --> C["Sessions 11–16<br/>Codespace on your own<br/>capstone repo"]
 ```
 
 | | Google Colab | GitHub Codespaces |
 |---|---|---|
-| **Used in** | Sessions 1–9 | Sessions 10–16 |
+| **Used in** | Sessions 1–9 | Session 10 |
 | **Account** | Google account | GitHub account (age 13+) |
 | **Cost** | Free | Free personal quota covers the course |
 | **Runs** | Notebooks: `pandas`, `plotly`, `yfinance` | Notebooks **and** Streamlit web apps |
@@ -38,9 +37,6 @@ flowchart LR
     ```
 
 5. Next session, reopen the **same** Codespace from [github.com/codespaces](https://github.com/codespaces) so your work carries over.
-
-!!! tip "Capstone (Session 11)"
-    Each student or team makes their own copy of the labs repo: on the repo page click **Use this template → Create a new repository**, then **Code → Codespaces → Create codespace**. Commit and sync at the end of every session.
 
 !!! note "Codespaces quota"
     Stop your Codespace when class ends (it also stops by itself after 30 minutes idle). Delete old Codespaces you no longer need from [github.com/codespaces](https://github.com/codespaces).

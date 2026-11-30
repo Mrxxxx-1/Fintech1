@@ -19,6 +19,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Ledger== | A record of who owns how much |
 | ==Double-spending== | Spending the same money twice, which a ledger must prevent |
 | ==Bank run== | Many customers withdrawing at once, more than a bank's reserves can cover |
+| ==Moat== | What stops competitors from copying a business |
 | ==Network effect== | A service gets more valuable as more people use it, which makes it hard to replace |
 
 ## Session 2 · Capital vs. Labor
@@ -126,6 +127,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 
 | Term | Plain-English meaning |
 |------|-----------------------|
+| ==Streamlit== | A Python library that turns a script into a web app |
 | ==Web app== | A program you use in a browser |
 | ==Widget== | An interactive control: slider, dropdown, text box |
 | ==Candlestick chart== | A chart showing each day's open, high, low and close |
@@ -133,7 +135,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Date range filter== | A control to pick which dates to show |
 | ==Caching== | Saving downloaded data so the app doesn't re-download it every time |
 
-## Sessions 11–16 · Capstone
+## Sessions 11–16 · Your Project
 
 | Term | Plain-English meaning |
 |------|-----------------------|
