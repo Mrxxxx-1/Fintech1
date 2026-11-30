@@ -38,47 +38,8 @@ These were the old Explain It Back prompts. Use them if there's time left, or as
 1. I tap my card, and the coffee shop sends the request to Stripe. Stripe routes it to Visa, and Visa asks my bank whether I can pay $100. The bank approves in about 2 seconds, but the money actually settles 1–2 days later. Of the $3.20 fee, about $1.80 goes to my bank (interchange fee), $0.15 to Visa and $1.25 to Stripe, so the shop keeps **$96.80**.
 2. Alice starts with $100. Her first $80 transfer is approved, leaving her $20. The second is declined because $20 < $80, so the double-spend is blocked. The ledger only ever moves money: the total starts at $150 (100 + 50 + 0 + 0) and ends at $150 (20 + 30 + 96.80 + 3.20).
 
-## Lab reference solution
+## Lab
 
-Tested. The last two prints show the final ledger and that money was conserved.
+The notebook is complete code: students run each cell, change the commented-out line, and predict the result. Expected: the second $80 transfer is declined, the coffee shop keeps $96.80 of $100, and money is conserved at $150.
 
-```python
-ledger = {"Alice": 100.00, "Bob": 50.00, "CoffeeShop": 0.00, "Stripe": 0.00}
-history = []
-
-
-def transfer(sender, receiver, amount):
-    # 1. Reject zero or negative amounts
-    if amount <= 0:
-        print(f"REJECTED: amount must be positive (got {amount})")
-        return False
-    # 2. Check the sender has enough money (no double-spending)
-    balance = ledger.get(sender, 0)
-    if balance < amount:
-        print(f"DECLINED: {sender} has ${balance:.2f}, needs ${amount:.2f}")
-        return False
-    # 3. Move the money
-    ledger[sender] -= amount
-    ledger[receiver] = ledger.get(receiver, 0) + amount
-    # 4. Record it
-    history.append({"from": sender, "to": receiver, "amount": amount})
-    print(f"APPROVED: {sender} -> {receiver} ${amount:.2f}")
-    return True
-
-
-def card_payment(customer, merchant, amount, pct=0.029, flat=0.30):
-    fee = round(amount * pct + flat, 2)
-    if not transfer(customer, merchant, amount):
-        return False
-    transfer(merchant, "Stripe", fee)
-    print(f"  Merchant keeps ${amount - fee:.2f} after a ${fee:.2f} fee")
-    return True
-
-
-start_total = sum(ledger.values())
-transfer("Alice", "Bob", 80)          # APPROVED
-transfer("Alice", "Bob", 80)          # DECLINED (Alice has $20)
-card_payment("Bob", "CoffeeShop", 100)  # Coffee shop keeps $96.80
-print(ledger)  # {'Alice': 20.0, 'Bob': 30.0, 'CoffeeShop': 96.8, 'Stripe': 3.2}
-print("Money conserved:", round(sum(ledger.values()), 2) == round(start_total, 2))
-```
+**Closing question (sample answer):** One ledger run by one party is a single point of failure: that party could change balances, or a hacker could. A blockchain gives every participant a copy and only accepts a new page when the network agrees, so no single bank has to be trusted. This sets up Session 6.
