@@ -61,10 +61,3 @@
 
 !!! todo "Build the teardown"
     Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts.
-
----
-
-!!! info "Go deeper (optional)"
-    :material-file-document: **Read:** [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) (Satoshi Nakamoto, 2008), the original Bitcoin white paper.
-
-    You don't need to read all 9 pages. Read the abstract, section 1 (Introduction) and section 12 (Conclusion), then answer in one sentence: what problem is Bitcoin trying to solve?
