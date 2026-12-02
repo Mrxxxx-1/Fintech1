@@ -1,6 +1,6 @@
 # Labs: Instructor Notes
 
-One lab per two-session meeting, at the end of the meeting. Each notebook has one or two `# TODO` cells, a test cell that prints `All tests passed!`, a few ready-made cells that use the student's code, a Your Turn cell, and one closing question. Students may use Gemini in Colab for the TODOs; ask them to explain their code before moving on.
+One lab per two-session meeting, at the end of the meeting. Some Exercises pages also end with one optional "Go deeper" video or reading for home; its sample answer is under the lab below. Each notebook has one or two `# TODO` cells, a test cell that prints `All tests passed!`, a few ready-made cells that use the student's code, a Your Turn cell, and one closing question. Students may use Gemini in Colab for the TODOs; ask them to explain their code before moving on.
 
 Expected numbers below come from the Nov 27, 2026 data snapshot. With live Yahoo data the last digits can differ slightly.
 
@@ -38,6 +38,8 @@ print(f"{top10['name'].iloc[0]}: {top10['market_cap'].iloc[0] / top10['market_ca
 Apple is #1 at about $5.21 trillion, 20.2% of the top-10 total. Eli Lilly has the highest share price ($1,392) but is only #9.
 
 **Closing question (sample answer):** One ledger run by one party is a single point of failure: that party could change balances, or a hacker could. A blockchain gives every participant a copy and only accepts a new page when the network agrees, so no single bank has to be trusted. This sets up Session 6.
+
+**Go deeper, Casual Finance video:** no sample answer yet. Watch it and add one here.
 
 ## Lab 2 · Market vs. Mattress (Session 4 page, covers Sessions 3–4)
 
@@ -95,6 +97,8 @@ All three had their worst days in March 2020 (BTC −37% and ETH −42% on Mar 1
 
 **Closing question (sample answer):** Money you need next year should not be in Bitcoin: it can easily be down 50% when you need it. Money you won't touch for 20 years can ride out swings, but even then most people keep crypto to a small slice they can afford to lose.
 
+**Go deeper, Bitcoin white paper (sample answer):** Paying someone online needs a trusted middleman (a bank or card network) to stop double-spending. Bitcoin lets two people pay each other directly, with a shared public ledger that the network agrees on instead of a middleman.
+
 ## Lab 4 · Crashes and Recovery (Session 8 page, covers Sessions 7–8)
 
 **TODO, `drawdown()`:**
@@ -124,3 +128,5 @@ All stocks took 1,256 days (back Aug 16, 2012); stocks + bonds took 603 days (ba
 ## Lab 5 · Stock & Crypto Explorer (Session 10 page, covers Sessions 9–10)
 
 Runs in GitHub Codespaces (`apps/10-explorer/`). Notes to come with the Session 10 lesson.
+
+**Go deeper, Steve Eisman interview (sample answer):** A technology can win while its stocks still lose: the internet changed everything, but many internet stocks crashed in 2000 because prices had run far ahead of profits. Eisman also says AI companies have no moat and that much of the boom rests on two companies still losing money (OpenAI and Anthropic). For young people he recommends skipping stock picking and investing steadily in an S&P 500 index fund (see the episode's chapters "Why the Dot-Com Bubble Is the Real Lesson for AI" and "What Should You Do With $1,000 Today?"; check the details against the video).
