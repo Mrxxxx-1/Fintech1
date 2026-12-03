@@ -1,4 +1,4 @@
-# Your Project
+# Final Project
 
 Pick one project and build it with any tools you like, AI included. The projects below are only ideas: change them or pitch your own.
 

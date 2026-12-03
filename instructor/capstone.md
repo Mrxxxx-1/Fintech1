@@ -1,6 +1,6 @@
 # Sessions 11–16 · Project Sprint: Instructor Notes
 
-Not published on the site. Students build one project of their choice; the [Your Project](../docs/capstone/index.md) page lists ideas for reference. Each student moves at their own pace, so there are no fixed per-session milestones.
+Not published on the site. Students build one project of their choice; the [Final Project](../docs/capstone/index.md) page lists ideas for reference. Each student moves at their own pace, so there are no fixed per-session milestones.
 
 ## Running a build session
 
