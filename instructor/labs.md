@@ -127,6 +127,62 @@ All stocks took 1,256 days (back Aug 16, 2012); stocks + bonds took 603 days (ba
 
 ## Lab 5 · Stock & Crypto Explorer (Session 10 page, covers Sessions 9–10)
 
-Runs in GitHub Codespaces (`apps/10-explorer/`). Notes to come with the Session 10 lesson.
+Runs in GitHub Codespaces (`apps/10-explorer/`). Students write a plain-English plan in the DESCRIBE comments, then have an AI assistant generate the code. Check the plan before they generate: it should name the widgets, the data function, what happens on a bad ticker, and the chart.
+
+**Reference solution, `app.py`** (tested with Streamlit's `AppTest`: AAPL and BTC-USD draw a candlestick chart; a bad ticker shows the friendly error; a start date after the end date shows an error):
+
+```python
+import sys
+from datetime import date
+from pathlib import Path
+
+import plotly.graph_objects as go
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # find fintech_data.py
+from fintech_data import load_ohlcv  # noqa: E402
+
+st.set_page_config(page_title="Stock & Crypto Explorer", page_icon="📈", layout="wide")
+st.title("📈 Stock & Crypto Explorer")
+
+ticker = st.text_input("Ticker", "AAPL").strip().upper()
+start = st.sidebar.date_input("Start date", date(2024, 1, 1))
+end = st.sidebar.date_input("End date", date.today())
+
+
+@st.cache_data
+def get_data(ticker, start, end):
+    return load_ohlcv(ticker, start=str(start), end=str(end))
+
+
+if start >= end:
+    st.error("Start date must be before end date.")
+    st.stop()
+
+try:
+    df = get_data(ticker, start, end)
+except Exception as err:
+    st.error(f"Couldn't load {ticker}: {err}")
+    st.stop()
+
+if df.empty:
+    st.warning(f"No data for {ticker} in that date range.")
+    st.stop()
+
+fig = go.Figure(go.Candlestick(
+    x=df.index, open=df["Open"], high=df["High"], low=df["Low"], close=df["Close"], name=ticker,
+))
+fig.update_layout(title=f"{ticker} daily price", xaxis_rangeslider_visible=False, height=600)
+st.plotly_chart(fig, width="stretch")
+```
+
+Run it with `streamlit run apps/10-explorer/app.py`; Codespaces opens port 8501 in a preview tab.
+
+Things to look for:
+
+- **Caching:** without `@st.cache_data`, every click re-downloads the data. Have students add a `print()` inside `get_data` and watch the terminal to see it run only once per ticker and date range.
+- **Errors:** AI-generated code often skips the `try/except`. Try a ticker like `NOTREAL` together; the app should show a message, not a red traceback.
+- **Deprecated arguments:** older AI answers use `use_container_width=True`; current Streamlit wants `width="stretch"`. A good moment to say "AI code can be out of date."
+- **Stretch ideas** for fast students: a moving-average line (`df["Close"].rolling(50).mean()` as a `go.Scatter`), a volume bar chart below, or a `st.metric` with the period's return.
 
 **Go deeper, Steve Eisman interview (sample answer):** A technology can win while its stocks still lose: the internet changed everything, but many internet stocks crashed in 2000 because prices had run far ahead of profits. Eisman also says AI companies have no moat and that much of the boom rests on two companies still losing money (OpenAI and Anthropic). For young people he recommends skipping stock picking and investing steadily in an S&P 500 index fund (see the episode's chapters "Why the Dot-Com Bubble Is the Real Lesson for AI" and "What Should You Do With $1,000 Today?"; check the details against the video).

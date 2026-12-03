@@ -123,6 +123,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Free cash flow== | Cash from operations minus spending on equipment |
 | ==10-K== | A public company's detailed annual report |
 | ==Earnings call== | A live call where executives discuss results with analysts |
+| ==Hallucination== | When an AI states something false, such as a wrong number, as if it were true |
 
 ## Session 10 · Streamlit & Plotly
 
