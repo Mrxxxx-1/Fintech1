@@ -111,7 +111,7 @@ nav:
       - "10 · Streamlit & Plotly":
           - Lesson: sessions/10-streamlit-plotly/lesson.md
           - Exercises: sessions/10-streamlit-plotly/exercises.md
-  - "Phase 2 · Your Project": capstone/index.md
+  - "Phase 2 · Final Project": capstone/index.md
   - Resources:
       - resources/index.md
       - Setup Guide: resources/setup.md

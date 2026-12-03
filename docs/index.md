@@ -23,7 +23,7 @@ A 16-session course on how ==capital== moves, how technology gets financed, and 
 flowchart LR
     F["<b>Foundations</b><br/>S1–S3<br/>Money · Equity · Compounding"] --> C["<b>Case Studies</b><br/>S4–S6<br/>SpaceX · Unitree · Crypto"]
     C --> T["<b>Toolkit</b><br/>S7–S10<br/>Risk · Business Models · AI · Streamlit"]
-    T --> K["<b>Your Project</b><br/>S11–S16<br/>Build & show a project"]
+    T --> K["<b>Final Project</b><br/>S11–S16<br/>Build & show a project"]
 ```
 
 ## Session Schedule
@@ -40,4 +40,4 @@ flowchart LR
 | 8 | Foundations | [How Tech Giants Make Money](sessions/08-tech-business-models/lesson.md) | Apple, Netflix, Microsoft, Google |
 | 9 | Foundations | [Market Psychology & AI-Powered Research](sessions/09-market-psychology-ai/lesson.md) | Recent earnings reactions |
 | 10 | Foundations | [Visualizing Finance: Streamlit & Plotly](sessions/10-streamlit-plotly/lesson.md) | 1-page explorer |
-| 11–16 | Project | [Your Project](capstone/index.md) | Your own project |
+| 11–16 | Project | [Final Project](capstone/index.md) | Your own project |

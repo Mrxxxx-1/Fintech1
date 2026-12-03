@@ -51,15 +51,15 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 
 | Term | Plain-English meaning |
 |------|-----------------------|
-| ==Venture capital== | Money from investors who fund young, risky, fast-growing companies |
+| ==Venture capital== | Money from investors who fund young, risky, fast-growing companies in exchange for ownership |
+| ==Funding round== | One sale of new shares by a private company to raise money (seed, Series A, B, …) |
 | ==Seed round== | A startup's first outside funding |
 | ==Pre-money valuation== | What a company is worth just before new investment |
 | ==Post-money valuation== | Pre-money value + the new money invested |
 | ==Share dilution== | Your ownership % shrinking when new shares are issued |
-| ==Secondary tender offer== | A private company lets employees sell existing shares to investors |
-| ==409A valuation== | An independent appraisal of a private company's share price |
-| ==S-1 filing== | The document a company files with the SEC before an IPO |
-| ==IPO== | Initial Public Offering: the first time shares are sold to the public |
+| ==Secondary tender offer== | Investors buy existing shares from a private company's employees and early investors at a set price |
+| ==S-1 filing== | The public document a company files with the SEC before an IPO, showing its finances and risks |
+| ==IPO== | Initial public offering: the first time a company sells shares to the public on a stock exchange |
 
 ## Session 5 · Unitree & IPO Mania
 
@@ -136,7 +136,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Date range filter== | A control to pick which dates to show |
 | ==Caching== | Saving downloaded data so the app doesn't re-download it every time |
 
-## Sessions 11–16 · Your Project
+## Sessions 11–16 · Final Project
 
 | Term | Plain-English meaning |
 |------|-----------------------|
