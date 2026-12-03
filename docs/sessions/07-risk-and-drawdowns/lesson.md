@@ -2,51 +2,72 @@
 
 ## Big Ideas
 
-### Key Formula
+### When Markets Fall
+
+Stock prices don't rise in a straight line; small drops happen every year. A fall of 20% or more from a recent high is called a ==bear market==. They feel like the end of the world while they happen, but the U.S. market has recovered from every one so far.
+
+| Fall from the high | What people call it |
+|-------------------:|---------------------|
+| −5% | A normal dip |
+| −10% | A correction |
+| −20% or more | A bear market |
+| −50% or more | A crash for the history books |
+
+### How Far From the Top?
+
+A ==drawdown== is how far a price is below its highest point so far. Drawdowns hurt more than they look: after a 50% fall, you need a 100% gain just to get back to where you started.
 
 \[
-\text{Drawdown}_t = \frac{P_t - \max_{s \le t} P_s}{\max_{s \le t} P_s}
+\text{Drawdown} = \frac{\text{Price today} - \text{Highest price so far}}{\text{Highest price so far}}
 \]
 
-### Bear market
+| Drawdown | Gain needed to get back |
+|---------:|------------------------:|
+| −10% | +11% |
+| −25% | +33% |
+| −50% | +100% |
+| −80% | +400% |
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==bear market==, then a `mermaid` diagram or a compact table.
+### Risk and Reward Travel Together
 
-### Drawdown
+Assets that grow faster usually swing harder. Higher ==volatility== and deeper drawdowns are the price you pay for higher long-run returns; there is no high return without the risk of big drops.
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==drawdown==, then a `mermaid` diagram or a compact table.
+| Asset | Yearly return | Worst drawdown |
+|-------|--------------:|---------------:|
+| U.S. bonds (AGG) | 3.0% | −18% |
+| S&P 500 (SPY) | 10.5% | −55% |
+| Nasdaq-100 (QQQ) | 14.3% | −53% |
+| Bitcoin (since 2015) | 55% | −83% |
 
-### Volatility
+*2004 to Nov 2026 unless noted, dividends reinvested. Data: fintech-labs snapshot.*
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==volatility==, then a `mermaid` diagram or a compact table.
+### Mixing Assets
 
-### Diversification
+==Diversification== works best when assets don't fall at the same time. ==Asset allocation== is how you split your money between them, such as 60% stocks and 40% bonds. In 2008, bonds rose while stocks crashed, so a mix fell much less than stocks alone.
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==diversification==, then a `mermaid` diagram or a compact table.
+| 2008 | Return |
+|------|-------:|
+| S&P 500 (SPY) | −37% |
+| U.S. bonds (AGG) | +8% |
+| Long-term Treasury bonds (TLT) | +34% |
 
-### Asset allocation
+### The Biggest Risk Is You
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==asset allocation==, then a `mermaid` diagram or a compact table.
+Your ==risk tolerance== is how big a loss you can sit through without panicking. ==Panic selling== turns a drop on paper into a real, permanent loss, and sellers often miss the recovery. The right allocation is one you can actually hold through a crash.
 
-### Risk tolerance
+| $10,000 in the S&P 500, Oct 2007 | Value |
+|-----------------------------------|------:|
+| At the bottom, Mar 2009 | $4,481 |
+| Sold at the bottom and kept in cash | $4,481 |
+| Held until Nov 2026 | $65,856 |
 
-!!! todo "Write this concept"
-    2–4 sentences explaining ==risk tolerance==, then a `mermaid` diagram or a compact table.
-
-### Panic selling
-
-!!! todo "Write this concept"
-    2–4 sentences explaining ==panic selling==, then a `mermaid` diagram or a compact table.
+*SPY with dividends reinvested.*
 
 ### Think About It
 
-!!! todo "Add 3 questions"
-    Questions that make students predict or argue *before* the explanation.
+1. Your $1,000 investment drops 50%. What percent does it need to gain to get back to $1,000?
+2. Would you rather earn 10% a year with drops of up to 50%, or 3% a year with drops of up to 15%? Does your answer change if you need the money next year?
+3. The market just fell 30% and every headline says it will fall more. What do you do with your investments?
 
 ### Watch & Discuss
 
@@ -60,15 +81,27 @@ Howard Marks, co-founder of Oaktree Capital, explains how his firm raised billio
 
 ## Case Study
 
-**Case:** The Dot-Com Crash, 2008 GFC, 2020 Liquidity Shock
+Three crashes, three different causes. Each one felt like it might never end.
 
-| Crash | Peak → trough | S&P 500 decline | Back to prior peak |
-|-------|---------------|----------------:|--------------------|
-| Dot-Com bust | Mar 2000 → Oct 2002 | ≈ −49% | ≈ 2007 (Nasdaq: ≈ −78%, took ~15 yrs) |
-| Global Financial Crisis | Oct 2007 → Mar 2009 | ≈ −57% | ≈ Mar 2013 |
-| COVID liquidity shock | Feb 2020 → Mar 2020 | ≈ −34% | ≈ Aug 2020 |
+| Crash | What caused it | Peak → bottom | S&P 500 fall | Back to the old high |
+|-------|----------------|---------------|-------------:|----------------------|
+| Dot-com bust | Internet stocks priced far above their profits | Mar 2000 → Oct 2002 | −48% | Oct 2006 |
+| 2008 financial crisis | Bad home loans brought down big banks | Oct 2007 → Mar 2009 | −55% | Aug 2012 |
+| COVID crash | The world shut down almost overnight | Feb 2020 → Mar 2020 | −34% | Aug 2020 |
 
-*Approximate, price index only (excludes dividends).*
+*SPY with dividends reinvested. Data: fintech-labs snapshot.*
 
-!!! todo "Build the teardown"
-    Use the four-question frame (customer → friction → who pays → moat) or a case-specific table. End with 2–3 discussion prompts.
+The Nasdaq-100, full of the tech stocks that led the bubble, fell 83% in the dot-com bust. It didn't get back to its 2000 high until 2015.
+
+```mermaid
+flowchart LR
+    A["Mar 2000<br/>Nasdaq peak"] --> B["Oct 2002<br/>−83%"]
+    B --> C["2008<br/>crashes again"]
+    C --> D["Feb 2015<br/>back to the peak"]
+```
+
+### Discussion
+
+- The COVID crash recovered in about five months; the Nasdaq took 15 years after the dot-com bust. What made the difference?
+- Someone sold everything in March 2009 "to be safe." What did they miss, and why is selling at the bottom so tempting?
+- Which of these crashes would have been hardest for you to sit through, and why?
