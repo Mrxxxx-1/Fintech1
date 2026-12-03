@@ -69,14 +69,6 @@ Your ==risk tolerance== is how big a loss you can sit through without panicking.
 2. Would you rather earn 10% a year with drops of up to 50%, or 3% a year with drops of up to 15%? Does your answer change if you need the money next year?
 3. The market just fell 30% and every headline says it will fall more. What do you do with your investments?
 
-### Watch & Discuss
-
-Howard Marks, co-founder of Oaktree Capital, explains how his firm raised billions just before 2008 and invested while everyone else panicked. Watch the clip, then answer the questions.
-
-| Clip | Ask yourself |
-|------|--------------|
-| [:simple-youtube: Investing through the end of the world](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=621s){ target="_blank" } (10:21 to 20:22) | Why is a crash the best time to buy, and why does it feel like the worst? |
-
 ---
 
 ## Case Study

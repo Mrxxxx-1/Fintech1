@@ -1,6 +1,6 @@
 # Session 7 · Risk vs. Reward: Instructor Notes
 
-Not published on the site. Sample answers for the [Session 7 lesson](../docs/sessions/07-risk-and-drawdowns/lesson.md). Lab 4 (on the Session 8 page) is in [labs.md](labs.md).
+Not published on the site. Sample answers for the [Session 7 lesson](../docs/sessions/07-risk-and-drawdowns/lesson.md). Lab 4 and the Go deeper answer (both on the Session 8 page) are in [labs.md](labs.md).
 
 ## Think About It
 
@@ -13,14 +13,6 @@ Not published on the site. Sample answers for the [Session 7 lesson](../docs/ses
 1. 100%. Half of $1,000 is $500, and $500 has to double to get back. Most students say 50%; that gap is the point of the drawdown table.
 2. For money you won't touch for decades, the 10% option: at 10% a year, $1,000 becomes about $45,000 in 40 years; at 3%, about $3,300. For money you need next year, the 3% option, because a 50% drop could hit right when you need it. Risk depends on your time horizon (Session 3).
 3. No right answer, but the honest one is "I'd want to sell." Good answers: don't sell money you won't need for years; keep investing on schedule (dollar-cost averaging) since prices are lower; and if you can't stand it, your allocation was too risky, so fix it after the storm, not during it.
-
-## Watch & Discuss
-
-Clip: [Howard Marks, "Investing through the end of the world"](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=621s) (10:21 to 20:22). These answers follow the chapter topics; check them against the clip before class.
-
-**Why is a crash the best time to buy, and why does it feel like the worst?**
-
-Prices fall because people sell in fear, not because the businesses suddenly became worthless, so the same dollar buys more future earnings. It feels like the worst time because the news is terrible, nobody knows where the bottom is, and what you already own is down too. The S&P 500 fell about 55% into March 2009 (with dividends) and was back at its old peak by August 2012, so buyers at the bottom did very well: $10,000 invested at the March 2009 low became about $147,000 by Nov 2026. Marks's firm raised money before 2008 so it had cash to invest during the panic.
 
 ## Case Study discussion
 

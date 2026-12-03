@@ -16,15 +16,11 @@ Not published on the site. Sample answers for the [Session 9 lesson](../docs/ses
 
 ## Watch & Discuss
 
-Clips from [Howard Marks on My First Million](https://www.youtube.com/watch?v=Kp__G0eUyIc). These answers follow the chapter topics; check them against the clips before class. Background reading: Marks's memo [AI Hurtles Ahead](https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead).
+Clip from [Howard Marks on My First Million](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=506s) (8:26 to 10:21). This answer follows the chapter topic; check it against the clip before class.
 
 **If good news is already expected, why can a stock fall on it?** (Second-level thinking, 8:26)
 
 A stock price already reflects what investors expect. If everyone expected great results, that is "priced in", so results that are good but not as good as hoped are a letdown. Second-level thinking asks "is this better than what the price already assumes?" instead of "is this a good company?" NVIDIA in the case study is a live example.
-
-**Is today's AI excitement hype, fundamentals, or both?** (AI hurtles ahead, 0:00)
-
-A strong answer says both, and separates them. Fundamentals: some companies earn real, growing revenue and profit from AI today (Microsoft's cloud grew 43%). Hype: prices that assume every AI company will win. A technology can be real and still overpriced: the internet changed everything, yet the Nasdaq-100 fell about 83% after 2000 (Session 7).
 
 ## Case Study discussion
 
@@ -40,6 +36,7 @@ A strong answer says both, and separates them. Fundamentals: some companies earn
 
 ## Notes
 
+- The same interview opens with Marks on the AI boom (0:00 to 8:26), cut from class to save time. If students ask whether AI is hype or real, it pairs well with his memo [AI Hurtles Ahead](https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead) and the Eisman Go deeper on the Session 10 page.
 - Next-day moves are close-to-close from the fintech-labs snapshot: MSFT +15.5% on Jul 30, 2026; GOOGL −12.6% on Oct 29; NVDA −2.9% on Nov 18. News reports sometimes quote intraday or after-hours moves (Microsoft "up as much as 17%", NVIDIA "up 4% after hours"), which is itself a lesson in checking the source.
 - NVIDIA's stock then fell another 3.3% and 14.0% over the next two days and jumped 31.5% on Nov 23, on news unrelated to earnings. If students look at the chart, keep the case to the day after the report.
 - Microsoft: fiscal Q4 2026 (ended Jun 30). Azure grew 43% vs. guidance of 39–40%; EPS $4.74 vs. about $4.24 expected; Azure passed $100B a year. Some analysts noted part of the EPS beat came from revaluing a private investment, a nice "read the fine print" point.

@@ -125,6 +125,8 @@ All stocks took 1,256 days (back Aug 16, 2012); stocks + bonds took 603 days (ba
 
 **Closing question (sample answer):** Diversification lowers risk but doesn't remove it. Bonds usually cushion stock crashes, but in 2022 rising interest rates hit both at once (all stocks fell about 25% from its peak, the mix about 21%). Owning different things helps most when they don't all react to the same cause.
 
+**Go deeper, Howard Marks on investing through 2008 (sample answer):** Prices fall because people sell in fear, not because the businesses suddenly became worthless, so the same dollar buys more future earnings. It feels like the worst time because the news is terrible, nobody knows where the bottom is, and what you already own is down too. The S&P 500 fell about 55% into March 2009 (with dividends) and was back at its old peak by August 2012: $10,000 invested at the March 2009 low became about $147,000 by Nov 2026. Marks's firm raised money before 2008 so it had cash to invest during the panic. This answer follows the chapter topic; check it against the clip (10:21 to 20:22).
+
 ## Lab 5 · Stock & Crypto Explorer (Session 10 page, covers Sessions 9–10)
 
 Runs in GitHub Codespaces (`apps/10-explorer/`). Students write a plain-English plan in the DESCRIBE comments, then have an AI assistant generate the code. Check the plan before they generate: it should name the widgets, the data function, what happens on a bad ticker, and the chart.
