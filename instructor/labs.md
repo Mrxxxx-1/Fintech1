@@ -74,6 +74,8 @@ print(f"${high:,.2f} per month")
 
 **Closing question (sample answer):** The first dollars have the most years to compound. A dollar invested at 15 doubles about five and a half times by 65 at 8%; a dollar invested at 25 has ten fewer years, so it misses the last, biggest doublings.
 
+**Go deeper, Paul Graham's "Startup = Growth" (sample answer):** At 6% a week, 72 ÷ 6 ≈ 12 weeks to double (5% ≈ 14 weeks, 7% ≈ 10). That is about four doublings a year, which is why Graham's table shows 5% a week turning into about 12.6× in a year. Investors pay for where that growth leads, not today's profit: a small share of a company that keeps doubling can end up worth far more than any profit it makes now. SpaceX's valuation is a bet on Starlink and future launches, not on this year's earnings.
+
 ## Lab 3 · Crypto vs. Stocks (Session 6 page, covers Sessions 5–6)
 
 **TODO, returns and volatility:**

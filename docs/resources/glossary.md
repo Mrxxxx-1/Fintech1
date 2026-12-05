@@ -6,10 +6,13 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 
 | Term | Plain-English meaning |
 |------|-----------------------|
+| ==Barter== | Trading goods directly for other goods, with no money in between |
+| ==Commodity money== | Money that is valuable in itself, like gold or silver coins |
 | ==Fiat currency== | Money that has value because a government says so and people trust it, not because it's backed by gold |
 | ==Legal tender== | Money that, by law, must be accepted to pay debts |
 | ==Fractional-reserve banking== | Banks keep only part of deposits on hand and lend out the rest |
 | ==Reserves== | The slice of deposits a bank keeps instead of lending |
+| ==Capital requirements== | Rules that make banks fund part of their loans with their own money, limiting how much they can lend |
 | ==Money multiplier== | How one deposit turns into more total money as it's lent and re-deposited |
 | ==Payment rails== | The chain of companies and networks a payment travels through |
 | ==Authorization== | The two-second "yes, this card can pay" check |
@@ -19,6 +22,7 @@ Every ==highlighted== term from the lessons, in plain English. Terms are grouped
 | ==Ledger== | A record of who owns how much |
 | ==Double-spending== | Spending the same money twice, which a ledger must prevent |
 | ==Bank run== | Many customers withdrawing at once, more than a bank's reserves can cover |
+| ==Transaction fee== | A small charge a payment company takes on every payment it handles |
 | ==Moat== | What stops competitors from copying a business |
 | ==Network effect== | A service gets more valuable as more people use it, which makes it hard to replace |
 

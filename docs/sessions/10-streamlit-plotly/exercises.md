@@ -1,4 +1,4 @@
-# Session 10 · Exercises
+# Session 10 · Exercises: Stock & Crypto Explorer
 
 Build a one-page stock and crypto explorer with a ticker box and a date filter.
 
