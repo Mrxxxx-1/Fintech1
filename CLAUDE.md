@@ -6,7 +6,7 @@ Public MkDocs Material site (deployed to GitHub Pages at https://mrxxxx-1.github
 
 ## Layout
 - Sessions 1–10: `docs/sessions/NN-slug/lesson.md`. Only the even sessions (2, 4, 6, 8, 10) also have `exercises.md`: one lab per meeting, at the end. Nav is explicit in `mkdocs.yml` (odd sessions link straight to the lesson).
-- **Session 1 is the finished exemplar; Sessions 2–3 are done too.** Sessions 4–10 are skeletons with `!!! todo` blocks to replace.
+- **All of Sessions 1–10 are written.** Session 1 is the exemplar to match when editing.
 - Sessions 11–16 are free project time, with no per-session pages, milestones or checklists (every student moves at their own pace). The single page `docs/capstone/index.md` holds project ideas for reference only (Portfolio Dashboard, Company Teardown, Start-Early Money App, Crypto vs. Stocks). Students use any tools, AI included; no template, setup steps or Python requirement.
 - `docs/resources/` (setup, AI protocol, glossary).
 - `instructor/` (outside `docs/`, not built): pacing in `instructor/README.md`; sample answers in `instructor/NN-slug.md`; lab solutions and expected outputs in `instructor/labs.md`; project-sprint notes and grading in `instructor/capstone.md`. The repo is public, so instructors read these as files; they just never appear on the site.
@@ -26,7 +26,7 @@ Students said the site felt too AI-generated. Don't add sections that describe t
 Just the title, a one-sentence goal, the "Open the lab in Colab" button and the "Save a copy" line. Everything else lives in the notebook. No starter code, steps, AI prompts, stretch or checklists on the page. Optional materials follow the same rhythm: at most one `!!! info "Go deeper (optional)"` box per meeting (a video or reading for home, with one or two questions), at the end of that meeting's Exercises page. Its sample answer goes in `instructor/labs.md` under that lab.
 
 ## Student labs (separate public repo)
-- Notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `E:\Fintech1-labs`).
+- Notebooks, data snapshots and Streamlit starters live in the public repo `Mrxxxx-1/fintech-labs` (local checkout: `../fintech-labs`, next to this repo).
 - Labs 1–4: Colab notebooks `notebooks/labN-slug.ipynb` (Lab 1 ledger + market-cap ranking on Session 2, Lab 2 compounding on Session 4, Lab 3 crypto volatility on Session 6, Lab 4 drawdowns on Session 8). Lab 5 is the Streamlit app on Session 10 via GitHub Codespaces (`apps/10-explorer/`).
 - Notebook style (match the instructor's own Colab): about 6 code cells, each starting `# Cell N: Short Title`, short comments, no markdown explanations, step tables, AI prompts, checklists or teach-backs. Students write the core code: one or two `# TODO` cells with a short spec in comments, each followed by a `Test It` cell of `assert`s with friendly messages that ends `print("All tests passed!")`. Then ready-made cells that use their code (charts, a commented-out line to tweak), a `Your Turn` cell (open task, blank), and one markdown cell with a single closing question in quotes.
 - Solutions for every TODO and Your Turn, expected outputs and the closing question's sample answer go in `instructor/labs.md`. The generator script is not in the repo; edit notebooks directly.

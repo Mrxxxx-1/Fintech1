@@ -7,20 +7,14 @@ Not published on the site. Sample answers for the [Session 9 lesson](../docs/ses
 1. A company reports record profits and its stock falls 10% the same day. How is that possible?
 2. Two companies both earned $50 billion in cash this year. Why might one of them be in much better shape than the other?
 3. You ask an AI chatbot for Apple's revenue last year and it answers instantly. How would you know if it's right?
+4. Howard Marks clip on second-level thinking ([My First Million](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=506s), 8:26 to 10:21): if good news is already expected, why can a stock fall on it?
 
 **Sample answers**
 
 1. The price already assumed great results. If investors expected even more, or the forecast for next quarter is weaker, "record profits" is a disappointment. Stocks move on results compared with expectations.
 2. What they do with the cash. If one spends $10B on equipment and the other $60B, the first has $40B of free cash flow and the second is $10B short. Spending can be a smart bet on the future, but the business has less cash to show for it today.
 3. Check the source: Apple's 10-K on SEC EDGAR or Apple's investor-relations site. Make sure the AI used the right fiscal year (Apple's ends in September). If the AI can't name a source, treat the number as a guess.
-
-## Watch & Discuss
-
-Clip from [Howard Marks on My First Million](https://www.youtube.com/watch?v=Kp__G0eUyIc&t=506s) (8:26 to 10:21). This answer follows the chapter topic; check it against the clip before class.
-
-**If good news is already expected, why can a stock fall on it?** (Second-level thinking, 8:26)
-
-A stock price already reflects what investors expect. If everyone expected great results, that is "priced in", so results that are good but not as good as hoped are a letdown. Second-level thinking asks "is this better than what the price already assumes?" instead of "is this a good company?" NVIDIA in the case study is a live example.
+4. A stock price already reflects what investors expect. If everyone expected great results, that is "priced in", so results that are good but not as good as hoped are a letdown. Second-level thinking asks "is this better than what the price already assumes?" instead of "is this a good company?" NVIDIA in the case study is a live example.
 
 ## Case Study discussion
 
@@ -35,6 +29,8 @@ A stock price already reflects what investors expect. If everyone expected great
 - Good questions are specific: "What were Microsoft's capital expenditures for the last four quarters?" or "What does Alphabet's 10-K list as its top risks?" Check numbers in the 10-K or the earnings release, and confirm the quarter and year.
 
 ## Notes
+
+- Answer 4 follows the chapter topic of the Marks clip; check it against the clip before class.
 
 - The same interview opens with Marks on the AI boom (0:00 to 8:26), cut from class to save time. If students ask whether AI is hype or real, it pairs well with his memo [AI Hurtles Ahead](https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead) and the Eisman Go deeper on the Session 10 page.
 - Next-day moves are close-to-close from the fintech-labs snapshot: MSFT +15.5% on Jul 30, 2026; GOOGL −12.6% on Oct 29; NVDA −2.9% on Nov 18. News reports sometimes quote intraday or after-hours moves (Microsoft "up as much as 17%", NVIDIA "up 4% after hours"), which is itself a lesson in checking the source.
