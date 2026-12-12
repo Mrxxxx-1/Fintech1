@@ -15,14 +15,14 @@ Every project is a public repo in the course organization, [mindset-fintech](htt
 
 **Each cohort (before Session 11)**
 
-1. In the classroom, create an assignment: individual or group, public repos, template `mindset-fintech/project-template`, and a repo prefix for the cohort such as `2027-spring`. Turn on **Grant students admin access**, so they can turn on GitHub Pages and connect Streamlit.
-2. Share the invite link. Repos appear as `2027-spring-<username or team>`. Students rename theirs to keep the prefix and add the project, such as `2027-spring-crypto-vs-stocks`.
+1. In the classroom, create an assignment: individual or group, public repos, template `mindset-fintech/project-template`, and the year as the repo prefix, such as `2027`. Turn on **Grant students admin access**, so they can turn on GitHub Pages and connect Streamlit.
+2. Share the invite link. Repos appear as `2027-<username or team>`. Students rename theirs to keep the prefix and add the project, such as `2027-crypto-vs-stocks`.
 3. If Streamlit Community Cloud can't see an organization repo, approve Streamlit in the organization's Settings → Third-party access.
 
 **At the end**
 
 1. Check each README has the question, a live link, a screenshot and the answer.
-2. Add the cohort's projects to the profile README table.
+2. Add the year's projects to the profile README table.
 3. Ask students to fork their repo to their own profile, then archive the cohort's repos (Settings → Archive) so they stay up but read-only.
 
 **Privacy.** Students are minors and the repos are public. Usernames that aren't full names, no personal details in repos, and a private repo for any student or parent who asks.
