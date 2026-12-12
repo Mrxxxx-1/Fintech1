@@ -69,7 +69,7 @@ A project starts with a question you can answer with data. Vague questions lead 
 
 ## Your Project Repo
 
-Your project lives in its own public repo in the course's GitHub organization, [mindset-fintech](https://github.com/mindset-fintech){ target="_blank" }, next to every other student's project. Accept the invite link from your instructor and the repo is created for you, with a README to fill in. Someone who only reads your README should come away knowing your question and your answer.
+Your project lives in its own public repo in the course's GitHub organization, [Mindset-Fintech](https://github.com/Mindset-Fintech){ target="_blank" }, next to every other student's project. Accept the invite link from your instructor and the repo is created for you, with a README to fill in. Someone who only reads your README should come away knowing your question and your answer.
 
 | Your README needs | Why |
 |-------------------|-----|

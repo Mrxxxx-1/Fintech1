@@ -2,10 +2,6 @@
 
 Each project asks one question about money or markets and answers it with real data. Course site: [mrxxxx-1.github.io/Fintech1](https://mrxxxx-1.github.io/Fintech1/)
 
-## 2027
-
-| Project | The question | Live demo |
-|---------|--------------|-----------|
-| [Repo name](https://github.com/mindset-fintech/repo-name) | "The project's question" | [Open](https://example.com) |
+Projects are listed here by year.
 
 For learning only, not investment advice.
