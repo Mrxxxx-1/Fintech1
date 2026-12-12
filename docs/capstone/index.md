@@ -66,3 +66,22 @@ A project starts with a question you can answer with data. Vague questions lead 
     | A verdict: is the extra return worth the extra risk? | A "worst month" for each asset |
 
     Data: daily prices from Yahoo Finance for `BTC-USD`, `ETH-USD` and `SPY`
+
+## Your Project Repo
+
+Your project lives in its own public repo in the course's GitHub organization, [mindset-fintech](https://github.com/mindset-fintech){ target="_blank" }, next to every other student's project. Accept the invite link from your instructor and the repo is created for you, with a README to fill in. Someone who only reads your README should come away knowing your question and your answer.
+
+| Your README needs | Why |
+|-------------------|-----|
+| The question | It's the first thing a visitor reads |
+| A live link | People click before they read code |
+| A screenshot | Shows the result even if the link breaks |
+| The answer, with a number | Shows the project did its job |
+
+| You built | Get a live link from |
+|-----------|----------------------|
+| A Streamlit app | [Streamlit Community Cloud](https://share.streamlit.io){ target="_blank" }, free, deploys straight from your repo |
+| A web page | GitHub Pages, in your repo's Settings → Pages |
+| A notebook | An "Open in Colab" badge at the top of your README |
+
+Use a GitHub username that isn't your full name, and keep personal details out of the repo. When you finish, fork the repo to your own profile so you keep a copy.
