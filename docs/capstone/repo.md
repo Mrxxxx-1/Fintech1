@@ -18,7 +18,7 @@ flowchart LR
 
 | Way to work | How | Good for |
 |-------------|-----|----------|
-| Codespace | **Code → Codespaces → Create codespace** | Streamlit apps and notebooks, same as Session 10 |
+| Codespace | **Code → Codespaces → Create codespace** | Streamlit apps, same as Session 10 |
 | Browser editor | Press `.` on the repo page | Quick README and text edits |
 | Your own computer | `git clone` the repo | If you already use Git locally |
 
@@ -39,7 +39,7 @@ Working in a group: pull before you start (`git pull`, or **Sync** in a Codespac
 | Put in the repo | Keep out of the repo |
 |-----------------|----------------------|
 | `README.md` and `screenshot.png` | API keys, passwords, `.env` files |
-| Your app or notebook | Files over 50 MB (GitHub refuses anything over 100 MB) |
+| Your app's code | Files over 50 MB (GitHub refuses anything over 100 MB) |
 | `requirements.txt` listing your packages | Your full name, school, or anything personal |
 | Small data files in `data/` | |
 
@@ -60,11 +60,6 @@ Someone who only reads your README should come away knowing your question and yo
 |-----------|----------------------|
 | A Streamlit app | [Streamlit Community Cloud](https://share.streamlit.io){ target="_blank" }: sign in with GitHub, **Create app**, pick your repo and `app.py`. It needs `requirements.txt`. |
 | A web page | **Settings → Pages**, deploy from the `main` branch. Your page needs an `index.html`. |
-| A notebook | An "Open in Colab" badge at the top of your README (below) |
-
-```markdown
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mindset-Fintech/2027-your-repo/blob/main/your-notebook.ipynb)
-```
 
 Open your live link in a private browser window before you share it, to check it works for someone who isn't signed in.
 
